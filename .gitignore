@@ -10,3 +10,7 @@ __pycache__/
 *.pth
 *.pt
 *.onnx
+
+wheels/*.whl
+
+sample_documents/pdfs/camscanner_notes.pdf
