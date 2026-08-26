@@ -1,0 +1,112 @@
+{
+  "clean_handwriting": {
+    "files": [
+      {
+        "file": "clean_handwritten.pdf",
+        "pages": 13,
+        "time_s": 68.89,
+        "avg_confidence": 0.9412,
+        "min_confidence": 0.903,
+        "empty_pages": [],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": 0.9412
+  },
+  "diagrams": {
+    "files": [
+      {
+        "file": "circuitplusalgo.pdf",
+        "pages": 20,
+        "time_s": 106.0,
+        "avg_confidence": 0.9262,
+        "min_confidence": 0.8426,
+        "empty_pages": [],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": 0.9262
+  },
+  "faint_scans": {
+    "files": [
+      {
+        "file": "badqualityimage.jpg",
+        "pages": 1,
+        "time_s": 0.36,
+        "avg_confidence": 0.0,
+        "min_confidence": 0.0,
+        "empty_pages": [
+          1
+        ],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": 0.0
+  },
+  "math_notes": {
+    "files": [
+      {
+        "file": "math_heavy.pdf",
+        "pages": 12,
+        "time_s": 0.21,
+        "avg_confidence": null,
+        "min_confidence": null,
+        "empty_pages": [],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": null
+  },
+  "messy_handwriting": {
+    "status": "empty",
+    "files": []
+  },
+  "mixed_documents": {
+    "files": [
+      {
+        "file": "AI-Chapter 3.pptx",
+        "pages": 148,
+        "time_s": 7.04,
+        "avg_confidence": 0.9748,
+        "min_confidence": 0.8918,
+        "empty_pages": [
+          33,
+          36,
+          37,
+          38,
+          43,
+          44,
+          49,
+          50,
+          51,
+          55,
+          56,
+          57,
+          69,
+          70,
+          73,
+          74,
+          77,
+          78,
+          79
+        ],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": 0.9748
+  },
+  "printed_text": {
+    "files": [
+      {
+        "file": "Transformer_Complexity_Intro_LitReview.docx",
+        "pages": 1,
+        "time_s": 0.02,
+        "avg_confidence": null,
+        "min_confidence": null,
+        "empty_pages": [],
+        "failed_pages": []
+      }
+    ],
+    "category_avg_confidence": null
+  }
+}

@@ -1,0 +1,1492 @@
+{
+  "document": "C:\\Users\\LENOVO\\Desktop\\ocr_engine\\ocr_tests\\mixed_documents\\AI-Chapter 3.pptx",
+  "source_type": "pptx",
+  "total_pages": 148,
+  "average_confidence": 0.9747688650628534,
+  "failed_pages": [],
+  "low_confidence_pages": [],
+  "processing_time": 6.929881699994439,
+  "cache_hit": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Chapter 3\nKnowledge Representation and Probabilistic Reasoning",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 2,
+      "text": "Overview\n3.1 Knowledge-based Agent\n3.2 Knowledge Representation Techniques and Issues in Representation\n3.3 Propositional & Predicate Logic\n3.4 Semantic networks and frames\n3.5 Probabilistic Reasoning, Inference using Bayes' Theorem\n3.6 Fuzzy logic: membership functions, fuzzy inference systems",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 3,
+      "text": "3.1 Knowledge-Based Agent\n\nKnowledge representation: process of capturing knowledge about a domain in a structured form that can be used by computer systems or human to reason, learn, and make decisions.\nA Knowledge-Based Agent is an intelligent agent that uses knowledge, represented in a structured and logical form, to make decisions and act in an environment. It relies on knowledge representation, inference, and logical reasoning to determine what actions to take.\nA knowledge-based agent (KBA) is an Al system that:\nStores knowledge about the world in a knowledge base\nUses inference rules to derive new knowledge\nMakes decisions based on logic and reasoning\nUpdates its knowledge as it perceives new information\nApplications: Expert systems, natural language processing, and machine learning",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 4,
+      "text": "Knowledge-based Agent Example: The Wumpus World\nThe Wumpus World is a classic example of a knowledge-based agent in AI.\nIt was inspired by a video game Hunt the Wumpus by Gregory yob in 1973.\nThe Wumpus world is a cave which has 4/4 rooms connected with passageways. So, there are total 16 rooms which are connected with each other.\nWe have a knowledge-based agent who will go forward in this world.\nThe cave has a room with a beast which is called Wumpus, who eats anyone who enters the room.\nThe Wumpus can be shot by the agent, but the agent has a single arrow.\nIn the Wumpus world, there are some Pits rooms which are bottomless, and if agent falls in Pits, then he will be stuck there forever.\nThe exciting thing with this cave is that in one room there is a possibility of finding a heap of gold. So, the agent goal is to find the gold and climb out the cave without falling into Pits or eaten by Wumpus.\nThe agent will get a reward if he comes out with gold, and he will get a penalty if eaten by Wumpus or falls in the pit.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 5,
+      "text": "Knowledge-based Agent Example: The Wumpus World\nThere are also some components which can help the agent to navigate the cave. These components are:\nThe room adjacent to the Wumpus room are smelly so that it would have some stench.\nThe room adjacent to PITs has a breeze, so if the agent reaches near to PIT, then he will perceive the breeze.\nThere will be glitter in the room if and only if the room has gold.\nThe Wumpus can be killed by the agent if the agent is facing to it, and Wumpus will emit a horrible scream which can be heard anywhere in the cave.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "5_embedded_image",
+      "text": "Breeze\nPIT\nStench\nBreeze\nBreeze\n0\nPIT\nWumpus\nBreeze\nStench\nBreeze\nBreeze\nPIT\nAgent",
+      "source": "ocr",
+      "confidence": 0.9477142563888005,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 6,
+      "text": "PEAS Description for Wumpus World\nPerformance Measure:\n+1000 for climbing out of the cave with the gold,\n-1000 for falling into a pit or being eaten by the wumpus,\n-1 for each action taken,\n-10 for using up the arrow\nThe game ends either when the agent dies or when the agent climbs out of the cave.\nEnvironment:\nA 4×4 grid of rooms, with walls surrounding the grid.\nThe agent always starts in the square labeled [1,1], facing to the east.\nThe locations of the gold and the Wumpus are chosen randomly, with a uniform distribution, from the squares other than the start square.\nIn addition, each square other than the start can be a pit, with probability 0.2.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 7,
+      "text": "PEAS Description for Wumpus World\nActuators:\nLeft Turn\nRight Turn\nMove Forward\nGrab\nRelease\nShoot\nSensors:\nIn the squares directly adjacent to the Wumpus, the agent will perceive a Stench.\nIn the squares directly adjacent to a pit, the agent will perceive a Breeze.\nIn the square where the gold is, the agent will perceive a Glitter.\nWhen an agent walks into a wall, it will perceive a Bump.\nWhen the Wumpus is killed, it emits a woeful Scream that can be perceived anywhere in the cave.\nThe percepts will be given to the agent program in the form of a list of five symbols.\nFor example, if there is a stench and a breeze, but no glitter, bump, or scream, the agent program will get [Stench, Breeze, None, None, None].",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 8,
+      "text": "Exploring The Wumpus World\nNow let's explore the Wumpus world and determine how the agent will find its goal by applying logical reasoning.\nAgent's First Step:\nInitially, the agent is in the first room or on the square [1,1], this room is safe for the agent, so to represent on the below diagram (a) that room is safe symbol OK is added. Symbol A is used to represent agent, symbol B for the breeze, G for Glitter or gold, V for the visited room, P for pits, W for Wumpus. At Room [1,1] agent does not feel any breeze or any Stench which means the adjacent squares [2,1] & [1,2] are also safe.\nAgent's Second Step:\nNow agent needs to move forward, so it will either move to [1, 2], or [2,1]. Let's suppose agent moves to the room [2, 1], at this room agent perceives some breeze which means Pit is around this room. The pit can be in [3, 1], or [2,2], so symbol P? is added to say that, is this Pit room?\nNow agent will stop and think and will not make any harmful move. The agent will go back to the [1, 1] room. The room [1,1], and [2,1] are visited by the agent, so we will use symbol V to represent the visited squares.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 9,
+      "text": "Exploring The Wumpus World\nAgent's Third Step:\nAt the third step, now agent will move to the room [1,2] which is OK. In the room [1,2] agent perceives a stench which means there must be a Wumpus nearby. But Wumpus cannot be in the room [1,1] as by rules of the game, and also not in [2,2] (Agent had not detected any stench when he was at [2,1]). Therefore, agent infers that Wumpus is in the room [1,3], and in current state, there is no breeze which means in [2,2] there is no Pit and no Wumpus. So, it is safe, and we will mark it OK, and the agent moves further to [2, 2]\nAgent's Fourth Step:\nAt room [2,2], here no stench and no breezes present so let's\nsuppose agent decides to move to [2,3]. At room [2,3] agent perceives glitter, so it should grab the gold\nand climb out of the cave.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 10,
+      "text": "Exploring The Wumpus World\nThe first step taken by the agent in the Wumpus world. (a) The initial situation, after percept [None, None, None, None, None]. (b) After moving to [2,1] and perceiving [None, Breeze, None, None, None].",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 11,
+      "text": "Exploring The Wumpus World\nTwo later stages in the progress of the agent. (a) After moving to [1,1] and then [1,2], and perceiving [Stench, None, None, None, None]. (b) After moving to [2,2] and then [2,3], and perceiving [Stench, Breeze, Glitter, None, None].",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 12,
+      "text": "3.2 Knowledge Representation Techniques and Issues in Representation\nKnowledge is the information about a domain that can be used to solve problems in that domain.\nThere are many other definitions such as:\nKnowledge is \"information combined with experience, context, interpretation, and reflection. It is a high-value form of information that is ready to apply to decisions and actions.\" (T. Davenport et al., 1998)\nKnowledge is \"human expertise stored in person's mind, gained through experience, and interaction with person's environment.\" (Sunasee and Sewery, 2002)\nKnowledge is information evaluated and organized by human mind so that it can be used purposefully, E.g. conclusions or explanations.\" (Rousa, 2002)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 13,
+      "text": "Knowledge",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 14,
+      "text": "Knowledge Representation\nKnowledge representation (KR) is the study of how knowledge about the world can be represented and what kinds of reasoning can be done with that knowledge.\nKnowledge Representation is the method used to encode knowledge in Intelligent Systems.\nThe objective of knowledge representation is to express the knowledge about the world in a computer-tractable form.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 15,
+      "text": "Approaches to Knowledge Representation\nA good system for knowledge representation should have:\nRepresentational Adequacy\nThe ability to represent the required knowledge;\nInferential Adequacy\nThe ability to manipulate the knowledge represented to produce new knowledge corresponding to that inferred from the original.\nInferential Efficiency\nThe ability to direct the inferential mechanisms into the most productive directions by storing appropriate guides;\nAcquisitional Efficiency\nThe ability to acquire new knowledge using automatic methods wherever possible rather than reliance on human intervention.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 16,
+      "text": "Issues in Knowledge Representation\nWhat is the nature of knowledge? How do we represent it?\nShould a representation scheme deal with particular domain or should it be general purpose?\nHow expressive is a representation scheme?\nAre any attributes of objects so basic that they have been occurred in almost every problem domain?\nAre there any important relationships that exist among attributes of objects?\nAt what level should knowledge be represented?",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 17,
+      "text": "Knowledge Representation Techniques",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 18,
+      "text": "Knowledge Representation Techniques\n2. Inheritable Knowledge: Tree Like representation\nKnowledge that can be inherited by sub-concepts or sub-objects from their parent concepts or objects.\nThe knowledge is organized into a hierarchy of classes or tree-like structure.\nExamples: Semantic Networks, Frames",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "18_embedded_image",
+      "text": "Animal\nSubclass\nSubclass\nHas\nReptile\nMammal\nHead\nSubclass\nDog\nInstance\nInstance\nIs\nRingo\nIs\nFemale\nRoxy\nMale",
+      "source": "ocr",
+      "confidence": 0.9974350859137142,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 19,
+      "text": "Knowledge Representation Techniques\n3. Procedural Knowledge: Rule-based representation\nKnowledge about how to perform a certain task or procedure.\nRule-based representation is a commonly used technique for representing procedural knowledge.\nA rule is an IF-THEN type statement: if <certain conditions are true> then <take certain actions>\nRule-1: IF the patient has a fever AND a cough AND a sore throat, THEN diagnose the patient with the flu.\nRule-2: IF the patient has a fever AND a rash, THEN diagnose the patient with chickenpox.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 20,
+      "text": "Knowledge Representation Techniques\n4. Inferential Knowledge: Logic-based representation\nInferential knowledge involves reasoning and inference based on available knowledge.\nLogic-based representation uses formal logic to represent knowledge. This technique is useful for representing knowledge in a clear, precise and unambiguous way.\nExamples of logic-based representation include propositional logic, predicate logic, fuzzy logic, neural networks.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 21,
+      "text": "3.3 Propositional & Predicate Logic\nKnowledge Representation using Logic\nLogic is defined as a formal language for expressing knowledge and ways of reasoning.\nLogic makes statements about the world which are true (or false).\nCompared to natural languages (expressive but context sensitive) and programming languages (good for concrete data structures but not expressive) logic combines the advantages of natural languages and formal languages.\nLogic is:\nconcise\nunambiguous\ncontext insensitive\nexpressive\neffective for inferences",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 22,
+      "text": "Knowledge Representation using Logic\nTypes of logic:\nDifferent types of logics are:\nPropositional logic\nFirst-order logic (First -order Predicate Logic).",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 23,
+      "text": "Propositional Logic\n\nA proposition is a declarative sentence to which only one of the \"Truth value\" (i.e. TRUE or FALSE) can be assigned (but not both).\nHence, the propositional logic is also called Boolean logic. When a proposition is true, we say that its truth value is T, otherwise its truth value is F.\nFor example:\nThe square of 4 is 16 → T\nThe square of 5 is 7 → F",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 24,
+      "text": "Atomic Sentences(Simple)\nThe atomic sentences consist of a single proposition symbol.\nEach such symbol stands for a proposition that can be true or false.\nWe use symbols that start with an uppercase letter and may contain other letters or subscripts, for example: P, Q,R,S, etc.\nFor example:\nP = Sun rises in West. (False sentence)\n\nComplex Sentences (molecular or combined or Compound)\nThe two or more statements connected together with some logical connectives such as AND (∧), OR (∨), Implication (→), etc.\neg: ( A ∧ B), ( A ∨ B ), ( A ⇒ B ) ,( A ⇔ B), ( A ∨ B ) ∧ ( A ∨ ¬ B )\nA sentence (well formed formula) is defined as follows:\n- A symbol is a sentence\n- If S is a sentence, then ¬ S is a sentence\n- If S is a sentence, then (S) is a sentence\n- If S and T are sentences, then (S ∧ ¬T), (S ∨ T), (S ∧ T), and (S ↔ T) are sentences.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 25,
+      "text": "Formal Logic Connectives\nA set of connectives:\n\nTruth Tables For Logic Connectives",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "25_embedded_image",
+      "text": "V\nAND\nΛ\nOR\n「\nLON\n=>\nimplies\n<=>\nmutual implication",
+      "source": "ocr",
+      "confidence": 0.8918239623308182,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "25_embedded_image",
+      "text": "P\nQ\n¬P\nP∧Q\nPVQ\nP⇒Q\nP⇔Q\nfalse\nfalse\ntrue\nfalse\nfalse\ntrue\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\nfalse\nfalse\nfalse\ntrue\nfalse\nfalse\ntrue\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue",
+      "source": "ocr",
+      "confidence": 0.9958668708801269,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 26,
+      "text": "Logic\nTautology: Tautology is notation in formal logic which is always true (valid).\nContradiction (Unsatisfiable): notation in formal logic which is always false.\nSatisfiable: If at least one sentence is true in the set.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 27,
+      "text": "Logical equivalence\nTwo proposition p and q are logically equivalent and written as if both p and q have identical truth values:",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "27_embedded_image",
+      "text": "Two sentences are logically equivalent iff true in same models:\nα ≡ β if and only if α = β andβ = α\n(α ∧ β) ≡ (β ∧ α) commutativity of ∧\n(α ∨ β) ≡ (β ∨ α) commutativity of V\n((α ∧ β) ∧ γ) ≡ (α ∧ (β ∧ γ)) associativity of ∧\n((α ∨ β) ∨ γ) ≡ (α ∨ (β ∨ γ)) associativity of ∨\n¬(¬α) ≡ α double-negation elimination\n(α ⇒ β) ≡ (¬β ⇒ ¬α) contraposition\n(α → β) ≡ (¬α ∨ β) implication elimination\n(α ⇔ β) ≡ ((α ⇒ β) ∧ (β ⇒ α)) biconditional eliminatio\n¬(α ∧ β) ≡ (¬α ∨ ¬β) De Morgan\n¬(α ∨ β) ≡ (¬α ∧ ¬β) De Morgan\n(α ∧ (β ∨ γ)) ≡ ((α ∧ β) ∨ (α ∧ γ)) distributivity of ∧ over ∨\n(α ∨ (β ∧ γ)) ≡ ((α ∨ β) ∧ (α ∨ γ)) distributivity of ∨ over ∧",
+      "source": "ocr",
+      "confidence": 0.970353113753455,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 28,
+      "text": "Inference rules in propositional logic",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 29,
+      "text": "Inference rules in propositional logic",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 30,
+      "text": "Q. \"If you send me an e-mail message then I will finish writing the program\", \"If you do not send me an e-mail message then I will go to sleep early\", and \"If I go to sleep early then I will wake up feeling refreshed\". Lead to the conclusion \"If I do not finish writing the program then I will wake up feeling refreshed\".",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "30_embedded_image",
+      "text": "et\np = \"You send me an e-mail message\"\nq = \"I will finish writing the program\"\nr = \"I will go to sleep early\"\ns = \"I will wake up feeling refreshed\"\nlypothesis:\na. p→q\nb. ¬p→r\nc. r →s\nConclusion: →q → s\nSteps\nOperations\nReasons\n1\np →q\nGiven hypothesis\n2\n¬q→¬p\nUsing contra positive on 1\n3\n¬p →r\nGiven hypothesis\n4\n¬q → r\nUsing hypothetical syllogism on 2 and 3\n5\nr → s\nGiven hypothesis\n6\n¬q → s\nUsing hypothetical syllogism on 4 and 5\nHence the given hypotheses lead to the conclusion -q → s",
+      "source": "ocr",
+      "confidence": 0.9741803724318743,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 31,
+      "text": "Clausal Forms",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 32,
+      "text": "CNF and DNF",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 33,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 34,
+      "text": "Conversion into Normal Form Examples:\n(p ⇔ q) →(¬ p ∧ r)\n((¬ p → ¬ q) ∧ ¬ r)\n(p → q) →(¬ r ∧ q)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 35,
+      "text": "Conversion to DNF\nExample: convert the following logic into DNF.\n(p ⇔ q) →(¬ p ∧ r)\n= ¬(p ⇔ q) ∨ (¬ p ∧ r)\n= ¬((p → q) ∧ (q → p) )∨ (¬ p ∧ r)\n= ¬((¬ p ∨ q) ∧ (¬q ∨ p)) ∨ (¬ p ∧ r)\n= ¬ (¬ p ∨ q) ∨ ¬ (¬q ∨ p) ∨ (¬ p ∧ r)\n= ( p ∧ ¬ q) ∨ (q ∧ ¬ p) ∨ (¬ p ∧ r)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 36,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 37,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 38,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 39,
+      "text": "Predicate Logic/ First Order Predicate Logic (FOPL)\nPredicate is a part of declarative sentences describing the properties of an object or relation among objects.\nFor example: \"is a student\" is a predicate as 'A is a student' and 'B is a student'.\nA predicate logic is a formal system that uses objects/ variables and quantifiers (∀, ∃) to formulate propositions.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "39_embedded_image",
+      "text": "Whereas propositional logic assumes world contains facts,\nfirst-order logic (like natural language) assumes the world\ncontains:\nobjects: wheel, door, body, engine, seat, car, passenger, driver,\npeople, houses, numbers, theories, Ronald McDonald, colors, baseball\ngames, wars, centuries, ...\nPredicates: Inside(car, passenger), Beside(driver, passenger),\nBrotherOf(person, person), BiggerThan(object, object), Inside(), part\nof(), HasColor(), OccurredAfter(), Owns(), ComesBetween(), ...\nFunctions: ColorOf(car), FatherOf(person), BestFriend(person),\nThirdInningOf(), OneMoreThan(), EndOf(), ...\nActi\nFunctions are relations with single value for each object\nGo to",
+      "source": "ocr",
+      "confidence": 0.9904403729098183,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 40,
+      "text": "First Order Predicate Logic (FOPL)\nAtomic Sentences:\nAtomic Sentences →Predicate (Term,.....)\nTerm → Function (Term,......) | Constant | Variable\nExample:\nBrother (Richard, John) which means Richard is the brother of John.\nMarried(Father(Richard), Mother(John)) which means father of Richard and Mother of John are married.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 41,
+      "text": "First Order Predicate Logic (FOPL)\nComplex Sentences:\nComplex sentences are made from atomic sentences using connectives.\nE.g. ¬S, S1 ∧ S2, S1 ∨ S2, etc\nExample: Colleague(Ram, Shyam) ∧ Colleague(Shyam, Ram) which means Shyam is the colleague of Ram and also Ram is colleague of Shyam.\nKing(Richard) ∨ King(John) which means either Richard or John is a king.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 42,
+      "text": "Quantification\nA quantifier is a symbol that permits one to declare the range or scope of variables in a logical expression.\nThe process of binding propositional variable over a given domain is called quantification.\nTwo common quantifier are the existential quantifier (\"there exists or for some or at least one\") and universal quantifier (\"for all or for each or for any or for every and or for arbitrary\").",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 43,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 44,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 45,
+      "text": "Nested Quantifiers\nWe often express more complex sentences using multiple quantifiers.\nExamples:\n1. Brothers are siblings.\n∀x ∀y Brother(x,y) → Sibling (x,y)\nTo say siblinghood is a symmetric relationship we can write:\n∀x,y Sibling (x,y) ⇔ Sibling (y,x)\n2. Everybody loves Somebody, which means that for every person, there is someone that person loves.\n∀x ∃y Loves(x, y)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 46,
+      "text": "Connection between ∃ and ∀\nThe two quantifiers are connected with each other through negation.\n\"Everyone likes ice cream\" means that there is no one who does not like ice cream.\nTherefore,\n∀x Likes (x, IceCream) is equivalent to ¬∃x ¬Likes (x, IceCream)\nBecause ∀ is really a conjunction over the universe of objects and ∃ is a disjunction, they do obey de Morgan's rules.\n∀x ¬P ≡ ¬ ∃x P\n¬∀x P ≡ ∃x ¬P\n∀x P ≡ ¬∃x ¬P\n∃x P ≡ ¬ ∀x ¬P",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 47,
+      "text": "Properties of Quantifiers\nFrom above examples we can derive following properties of quantifiers:\n∀x ∀y is same as ∀y ∀x\n∃x ∃y is same as ∃y ∃x\n∃x ∀y is not same as ∀y ∃x because :",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "47_embedded_image",
+      "text": "x ∀ y Loves(x, y)\nThere is a person who loves everyone in the world\"\ny ∃ x Loves(x, y)\nEveryone in the world is loved by at least one person",
+      "source": "ocr",
+      "confidence": 0.9714905321598053,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 48,
+      "text": "Translating English into FOPL\nEvery gardener likes the sun.\nYou can fool some of the people all of the time.\nYou can fool all of the people some of the time.\nAll purple mushrooms are poisonous.\nNo purple mushroom is poisonous.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 49,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 50,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "50_embedded_image",
+      "text": "All purple mushrooms are poísonous.\nx (mushr oom( x) ^ pur pl e( x)) => poi sonous(x)",
+      "source": "ocr",
+      "confidence": 0.9712397158145905,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 51,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 52,
+      "text": "Translating Sentences into FOPL\n\"All married employees earning Rs. 2,25,000 or more per year in Nepal pay taxes.\"\n\"The University professor earn Rs. 4, 00,000 and has to pay maximum tax.\"\n\"No other employees earn more than the University professor.\"\n\"Some of the Nepalese earn less than Rs.200 per day and don't have to pay tax.\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 53,
+      "text": "Translating Sentences into FOPL\n\"All married employees earning Rs. 2,25,000 or more per year in Nepal pay taxes.\"\n∀x[Married(x)∧(earns(x,225000)∨earns (x, above 225000)) →pay(x, tax)]\n\n\"The University professor earn Rs. 4, 00,000 and has to pay maximum tax.\"\n∀xProfessor(x) ∧ earns(x,4,00,000) →pay(x, maxtax)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 54,
+      "text": "Translating Sentences into FOPL\n\"No other employees earn more than the University professor.\"\n∀x ∀y ¬Professor(x) ∧ Professor(y) → earnless(x,y)\n\n\"Some of the Nepalese earn less than Rs.200 per day and don't have to pay tax.\"\n∃x(Citizen(x) ∧ earnless(x,200)) ∧ ¬pay(x,tax)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 55,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 56,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 57,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 58,
+      "text": "CNF for Quantified Statements\n1. Eliminate bi-conditionals and implications:\n• Eliminate ⇔, the replacing α ⇔ β with (α ⇒ β) ∧ (β ⇒ α).\n• Eliminate ⇒, then replacing α ⇒ β with ¬α ∨ β.\n2. Move ¬ inwards:\n• ¬(∀ x p) ≡ ∃ x ¬p,\n• ¬(∃ x p) ≡ ∀ x ¬p,\n• ¬(α ∨ β) ≡ ¬α ∧ ¬β,\n• ¬(α ∧ β) ≡ ¬α ∨ ¬β,\n• ¬¬α ≡ α.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 59,
+      "text": "CNF for Quantified Statements\n3. Regulate the variables apart by renaming them: each quantifier should use a different variable.\n4. Skolemize: In this, each existential variable is replaced by a Skolem constant or Skolem function of the enclosing universally quantified variables.\n• For example, this ∃x Rich(x) will become Rich(G1) where G1 is a new Skolem constant.\n• \"Everyone has a heart\" ∀ x Person(x) ⇒ ∃ y Heart(y) ∧ Has(x, y) becomes ∀ x Person(x) ⇒ Heart(H(x)) ∧ Has(x, H(x)), where H is a new symbol in the given equation (Skolem function).\n5. Drop universal quantifiers, For instance, ∀ x Person(x) becomes Person(x).\n6. Distribute ∧ over ∨: Now (α ∧ β) ∨ γ is equivalent to(α ∨ γ) ∧ (β ∨ γ)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 60,
+      "text": "CNF for Quantified Statements: Examples",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 61,
+      "text": "CNF for Quantified Statements: Examples",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 62,
+      "text": "CNF for Quantified Statements: Examples",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 63,
+      "text": "Resolution Principle\nThe resolution rule in propositional logic is a single valid inference rule that produces a new clause implied by two clauses.\nResolution principle was introduced by John Alan Robinson in 1965.\nThe resolution technique can be applied for sentences in propositional logic and first-order logic.\nResolution technique can be used only for disjunctions of literals to derive new conclusion.\nThe resolution rule for the propositional calculus can be stated as following: (P ∨ Q) and (¬Q ∨ R), gives (P ∨ R).",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 64,
+      "text": "Resolution Principle\nResolution refutation proves a theorem by negating the statement to be proved and adding this negated goal to the set of axioms that are known to be true.\nUse the resolution rule of inference to show that this leads to a contradiction.\nOnce the theorem prover shows that the negated goal is inconsistent with the given set of axioms, it follows that the original goal must be consistent.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 65,
+      "text": "Steps for Resolution Refutation Proofs\n\nPut the premises or axioms into clause form.\nAdd the negation of what is to be proved, in clause form, to the set of axioms.\nResolve these clauses together, producing new clauses that logically follow from them.\nProduce a contradiction by generating the empty clause.\nThe substitutions used to produce the empty clause are those under which the opposite of the negated goal is true.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 66,
+      "text": "Binary Resolution Proof Procedure",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 67,
+      "text": "Binary Resolution Proof Procedure",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 68,
+      "text": "Examples 1",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 69,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 70,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 71,
+      "text": "Example 2: \"Lucky Student\"\nAnyone passing his history exam and winning the lottery is happy.\nAnyone who studies or is lucky can pass all his exams.\nJohn didn't study but he is lucky.\nAnyone who is lucky wins the lottery.\nConclusion: \"John is happy.\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 72,
+      "text": "Example 2\n\n5. Conclusion: \"John is happy.\"\nhappy(John)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "72_embedded_image",
+      "text": "Lucky student\"\n1. Anyone passing his history exams and winning the lottery is\nhappy\n− ∀X(pass(X,history) ^ win(X,lottery) → happy(X))\n2. Anyone who studies or is lucky can pass all his exams.\n− ∀X∀Y(study(X) v lucky(X) → pass(X,Y))\n3. John did not study but he is lucky\n¬ ¬study(john) ∧ lucky(john)\n4. Anyone who is lucky wins the lottery.\n− ∀X(lucky(X) → win(X,lottery))",
+      "source": "ocr",
+      "confidence": 0.982122826576233,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 73,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 74,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 75,
+      "text": "Example 3:\"Exciting Life\"\n\nAll people who are not poor and are smart are happy.\nThose people who read are not stupid.\nJohn can read and is wealthy.\nHappy people have exciting lives.\nConclusion: \"Can somebody be found with an exciting life?\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 76,
+      "text": "Example 3\n\"Exciting Life\"\nAll people who are not poor and are smart are happy.\n∀x (¬poor(x) ^ smart(x) → happy(x))\n2. Those people who read are not stupid.\n∀x(read(y) →smart(y))\nAssume {∀x smart(y) ≡ ¬stupid(y)}\nJohn can read and is wealthy.\nread(John) ^ ¬poor(John)\nAssume { wealthy(John) ≡ ¬poor(John)}\nHappy people have exciting lives.\n∀x(happy(z) → exciting-life(z))\nCan somebody be found with an exciting life.\n∃x exciting-life(w)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 77,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 78,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 79,
+      "text": "",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 80,
+      "text": "Example 4:\nSteve only likes easy courses.\nScience courses are hard.\nAll courses in basket weaving department are easy.\nBK301 is a basket weaving course.\nConclusion: \"What course would Steve like?\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 81,
+      "text": "Example 4:",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 82,
+      "text": "Example 5:\nMarcus was a man.\nMarcus was a Pompeian.\nAll Pompeians were Roman.\nCaesar was a ruler.\nAll Pompeians were either loyal to Caser or hated him.\nEveryone is loyal to someone.\nIf people tries to assassinate rulers, then they are not loyal to them.\nMarcus tried to assassinate Caesar.\nConclusion: \"Was Marcus loyal to Caesar?\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 83,
+      "text": "Example 5:",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 84,
+      "text": "Example 5:",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 85,
+      "text": "Example 6:\nIt is a crime for an American to sell weapons to hostile nations.\nNono has some missiles.\nAll the missiles owned by Nono were sold to it by Colonel West.\nMissiles are weapons.\nAn enemy of America counts as hostile.\nColonel West is an American.\nThe country Nono is an enemy of America.\nConclusion: \"Is West Criminal?\"",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 86,
+      "text": "Example 6",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 87,
+      "text": "Example 6",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 88,
+      "text": "Example 6",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 89,
+      "text": "Rule Based Deduction System\nRule-based systems (RBS) provide automatic problem-solving tools for capturing the human expertise and decision making.\nRBS are means for codifying the problem solving of human experts.\nExperts typically express most of their problem-solving techniques in terms of antecedent-consequent rules.\nThe main properties of rule-based systems are:\nThey incorporate practical human knowledge in if-then rules.\nThey can solve a wide range of potentially complex problems by selecting relevant rules and then combining the results.\nThey adaptively determine the best sequence of rules to examine.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 90,
+      "text": "Forward Chaining\n\nForward chaining is one of the two main methods of reasoning when using inference rules.\nDescribed logically as repeated application of modus ponens.\nForward chaining is a popular implementation strategy for expert systems, business and production rule systems.\nForward chaining starts with the available data and uses inference rules to extract more data until a goal is reached.\nAn inference engine using forward chaining searches the inference rules until it finds one where the antecedent (If clause) is known to be true. When such a rule is found, the engine can conclude, or infer, the consequent (Then clause), resulting in the addition of new information to its data.\nInference engines will iterate through this process until a goal is reached.\nBecause the data determines which rules are selected and used, this method is called data-driven.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 91,
+      "text": "Forward Chaining: Example\n\nExample\nThe rule base contains the following four rules:\n- If X croaks and eats flies - Then X is a frog.\n- If X chirps and sings - Then X is a canary.\n- If X is a frog - Then X is green.\nIf X is a canary - Then X is yellow.\nGoal: conclude the color of a pet named Fritz, given that he croaks and eats flies.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 92,
+      "text": "Forward Chaining: Example\n\nInference Mechanism:\nThis rule base would be searched and the first rule would be selected, because its antecedent (If Fritz croaks and eats flies) matches our data. Now the consequents (Then X is a frog) is added to the data.\nThe rule base is again searched and this time the third rule is selected, because its antecedent (If Fritz is a frog) matches our data that was just confirmed. Now the new consequent (Then Fritz is green) is added to our data.\nNothing more can be inferred from this information, but we have now accomplished our goal of determining the color of Fritz.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 93,
+      "text": "Backward Chaining\n\nBackward chaining (or backward reasoning) is an inference method that can be described as working backward from the goal(s).\nIt is used in automated theorem provers, proof assistants and other artificial intelligence applications.\nRules are based on the modus ponens inference rule.\nIt is one of the two most commonly used methods of reasoning with inference rules and logical implications.\nBackward chaining starts with a list of goals and works backwards from the consequent to the antecedent to see if there is data available that will support any of these consequents.\nAn inference engine using backward chaining would search the inference rules until it finds one which has a consequent (Then clause) that matches a desired goal.\nIf the antecedent (If clause) of that rule is not known to be true, then it is added to the list of goals.\nBecause the list of goals determines which rules are selected and used, this method is called goal-driven, in contrast to data-driven forward-chaining inference. The backward chaining approach is often employed by expert systems.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 94,
+      "text": "Backward Chaining: Example\nExample\nThe rule base contains the following four rules:\n- If X croaks and eats flies - Then X is a frog.\n- If X chirps and sings - Then X is a canary.\n- If X is a frog - Then X is green.\nIf X is a canary - Then X is yellow.\n\nGoal: conclude the color of a pet named Fritz, given that he croaks and eats flies.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 95,
+      "text": "Backward Chaining: Example\nInference Mechanism:\nThis rule base would be searched and the third and fourth rules would be selected, because their consequents (Then Fritz is green, Then Fritz is yellow) match the goal (to determine Fritz's color).\nIt is not yet known that Fritz is a frog, so both the antecedents (If Fritz is a frog, If Fritz is a canary) are added to the goal list.\nThe rule base is again searched and this time the first two rules are selected, because their consequents (Then X is a frog, Then X is a canary) match the new goals that were just added to the list.\nThe antecedent (If Fritz croaks and eats flies) is known to be true and therefore it can be concluded that Fritz is a frog, and not a canary.\nThe goal of determining Fritz's color is now achieved (Fritz is green if he is a frog, and yellow if he is a canary, but he is a frog since he croaks and eats flies; therefore, Fritz is green).",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 96,
+      "text": "3.4 Semantic Networks and Frames\nSemantic Nets\nSemantic network is an alternative to predicate logic as a form of knowledge representation.\nIt is the study of Meaning.\nSemantic networks can\nShow natural relationships between objects/concepts\nBe used to represent declarative/descriptive knowledge\nSemantic Network is the graphical representation of the knowledge.\nSemantic networks are constructed using nodes linked by directional lines called arcs\nNodes are sometimes referred to as objects.\nArcs represent the links or edges.\nThe links are used to express relationships.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 97,
+      "text": "Semantic Networks\nTwo types of commonly used links are i. IS-A, and ii. A-KIND-OF\nIS-A means \"is an instance of' and refers to a specific member of a class.\nNodes are used to represent physical objects, concepts, or situation.\nThe idea is that we can store our knowledge in the form of a graph, with nodes representing objects in the world, and arcs representing relationships between those objects.\nSemantic network is a declarative graphic representation that can be used to represent knowledge and support automated systems for reasoning about the knowledge.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 98,
+      "text": "Semantic Networks: Example\nThe given Semantic Network is intended to represent the following data:\n- Tom is a cat.\n- Tom caught a bird.\n- Tom is owned by John.\n- Tom is ginger in color.\n- Cats like cream.\n- The cat sat on the mat.\n- A cat is a mammal.\n- A bird is an animal.\n- All mammals are animals.\n- Mammals have fur.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 99,
+      "text": "Semantic Networks: Example",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 100,
+      "text": "Semantic Networks: Example\nConvert the following sentences into semantic network.\nThe height of an adult male is 5.10.\nBaseball player is an adult male.\nAdult male is a person.\nBatting average of a baseball player is 0.252.\nPee-wee-Reese is a Fielder.\nFielder is a baseball player.\nTeam of Pee-wee-Reese is Brooklyn Dodger.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 101,
+      "text": "Semantic Networks\nAdvantages of a semantic network\nEasy to understand.\nQuick inference possible.\nSupports default reasoning.\nDisadvantages of a semantic network\nincomplete\nno interpretation standard",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 102,
+      "text": "3.4 Semantic Networks and Frames\nFrames",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "102_embedded_image",
+      "text": "A frame is a data structure containing typical knowledge about a concept or\nobject (Marvin Minsky (mid 1970s)).\nA frame represents knowledge about real world things (or entities).\nEach frame has a name and slots. Slots are the properties of the entity that\nhas the name, and they have values or pointer to other frames (a table like\ndata structure).\nA particular value may be:\na default value\nan inherited value from a higher frame\na procedure, called a daemon, to find a value\na specific value, which might represent an exception.",
+      "source": "ocr",
+      "confidence": 0.9975624517960981,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 103,
+      "text": "Frames\nFrame is a type of schema used in many AI applications including vision and natural language processing that provides a convenient structure for representing.\nFrame is similar to a record structure and corresponding to the fields and values are slots and slot fillers.\nBasically, it is a group of slots and fillers that defines a stereotypical object.\nA single frame is not much useful. Frame systems usually have collection of frames connected to each other.\nValue of an attribute of one frame may be another frame.\nFrames are also useful for representing commonsense knowledge.\nWhile semantic nets are basically a two-dimensional representation of knowledge, frames add a third dimension by allowing nodes to have structures.\nBy using frames in the filler slots and inheritance, very powerful knowledge representation systems can be built.\nFrame-based expert systems are very useful for representing causal knowledge because their information is organized by cause and effect.\nFrames are generally designed to represent either generic or specific knowledge.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 104,
+      "text": "Frames\nA frame for a book is given below:",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "104_embedded_image",
+      "text": "Slots\nen\nFillers\npublisher\no\nThomson\ntitle\nuuo\nExpert Systems\nauthor\nGiarratano\nedition\nf\nThird\nyear\nd\n1998\ne\npages\n600",
+      "source": "ocr",
+      "confidence": 0.9390496611595154,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 105,
+      "text": "Frames",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 106,
+      "text": "Frames\nAdvantages\nKnowledge can be naturally structured\nEasy to include the idea of default values, detect missing values, include specialized procedure and to add further slots to the frames.\nDisadvantages\nComplex\nReasoning is difficult\nExplanation is difficult",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 107,
+      "text": "3.5 Probabilistic Reasoning, Inference using Bayes' Theorem\nReasoning in Al\nReasoning is the process of drawing conclusions, making decisions, or solving problems based on available information, knowledge, and logical rules.\nReasoning allows machines to simulate human-like thought processes so that they can act intelligently even in uncertain, incomplete, or complex situations.\nStatistical Reasoning\nStatistical reasoning is the process of using data, probability, and statistical methods to make inferences, draw conclusions, or make predictions under uncertainty.\nUnlike purely logical reasoning (i.e. Deterministic), statistical reasoning accepts uncertainty and asks \"how likely is this conclusion?\" i.e. Probabilistic",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 108,
+      "text": "3.5 Probabilistic Reasoning, Inference using Bayes' Theorem\nWhen to Prefer Statistical Reasoning?\nOutcomes are uncertain/costly.\nYou need probabilities, not just labels.\nDecisions require trade-offs (precision vs. recall, risk vs. reward).\nYou must explain and quantify uncertainty to stakeholders.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 109,
+      "text": "Probability & Bayes Theorem\n\nAn important goal for many problems solving systems is to collect evidence as the system goes along and to modify its behavior on the basis of evidence.\nTo model this behavior, we need a statistical theory of evidence.\nBayesian statistics is such a theory. The fundamental notion of Bayesian statistics is that of condition probability.\nRead the expression as the probability of Hypothesis H given that we have observed evidence E.\nTo compute this, we need to take into account the prior probability of H (the probability that we would assign to H if we had no evidence) & the extent to which E provides evidence of H. To do this we need to define a universe that contains an exhaustive, mutually exclusive set of Hi, among which we are trying to discriminate.\nP(Hi\\E)=The probability that hypothesis Hi is true given evidence E.\nP(E\\Hi)= The probability that we will observe evidence E given that hypothesis Hi is true.\nP(Hi) = The apriori probability that hypothesis Hi is true in the absence of any specific evidence.\nThese probabilities are called prior probabilities.\nBayes theorem states then that : P(Hi\\E)=[P(E\\Hi)* P(Hi)]/P(E)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 110,
+      "text": "Tour through Probability\nAll probabilities are between 0 and 1.\nNecessarily true propositions have probability=1 and necessarily false propositions have probability=0.\nConjunctions and Disjunctions:\nP(A & B) = P(A) x P(B)\nP(A v B) = P(A) + P(B) (mutually exclusive)\nP(A v B) =P(A)+P(B) - P(A & B) (not mutually exclusive)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 111,
+      "text": "Joint Probability\nCompletely specifies all beliefs in a problem domain.\nJoint probability Distribution is an n-dimensional table with a probability in each cell of that state occurring.\nWritten as P(X1, X2, X3 ..., Xn)\nWhen instantiated as P(x1,x2 ..., xn).\nExample: Domain with 2 variables each of which can take on 2 states.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "111_embedded_image",
+      "text": "P(Toothache, Cavity)\nToothache\n¬Toothache\nCavity\n0.04\n0.06\n¬Cavity\n0.01\n0.89",
+      "source": "ocr",
+      "confidence": 0.997716142071618,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 112,
+      "text": "Bayes Theorem: Example",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 113,
+      "text": "Bayes Theorem: Example\nAt a certain University, 4% men are over 6 feet tall and 1% women are over 6 feet tall. The total student population is divided in the ratio 3:2 in favor of women. If a student is selected at random from among all those over 6 feet tall, what is the probability that the student is a woman?\nP(M)=2/5 = 0.4\nP(W)=3/5 = 0.6\nP(T/M)=4% = 0.04\nP(T/W)=1%=0.01",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 114,
+      "text": "Bayes Theorem: Example",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 115,
+      "text": "Uncertainty in Reasoning\n\nIn Al, reasoning often happens with incomplete, noisy, or ambiguous information.\nUnlike classical logic (where facts are either true or false), real-world reasoning must handle situations where truth is unknown or probabilistic.\nUncertainty in reasoning refers to the methods Al uses to draw conclusions when data, knowledge, or rules are incomplete or uncertain.\nSources of Uncertainty\nIncomplete knowledge - We don't have all facts.\nExample: We know it's cloudy, but not if it will rain.\nNoisy or imprecise data - Sensors or human input may be inaccurate.\nExample: Temperature sensor giving ±2°C error.\nAmbiguity- Multiple interpretations of the same data.\nExample: The word \"bank\" could mean riverbank or financial institution.\n• Randomness in the environment - Some events are inherently probabilistic.\nExample: Tossing a coin, patient recovery times.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 116,
+      "text": "Uncertain Knowledge",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 117,
+      "text": "Making Decisions Under Uncertainty\nOne way of dealing with uncertainty in AI is with Bayesian Network.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 118,
+      "text": "Bayesian Networks (Bayes N/W, Belief N/W, Directed Acyclic Graph)\n\nIt is a probabilistic graphical model that represents a set of random variables and their conditional dependencies via a directed acyclic graph.\nNodes represent the random variables and the edges represent conditional dependencies.\nEach node is associated with a probability function.\nProbabilistic reasoning in AI is required to deal with uncertainty of the problem.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 119,
+      "text": "Bayesian Network for Alarm Domain\nYou have a burglar alarm installed in your home. It is fairly reliable at detecting a burglary, but also responds on occasion to minor earthquakes. You also have two neighbors, John and Mary, who have promised to call you at work when they hear the alarm. John always calls when he hears the alarm, but sometimes confuses the telephone ringing with the alarm and calls then, too. Mary, on the other hand, likes rather loud music and sometimes misses the alarm altogether. We would like have to estimate the probability of a burglary with given evidence who has or has not call. Variables are Burglary, Earthquake, Alarm, JohnCalls and MaryCalls. The probabilities associated with the nodes reflect our representation of the causal relationships. What is the probability that the alarm has sounded, but neither burglary nor an earthquake has occurred, and both John and Mary call?",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "119_embedded_image",
+      "text": "Burglary\nEarthquake\nP(B)\nP(E)\n.001\n.002\nB\nE\nP(A)\nT\nT\n.95\nTFF\nF\n.94\nAlarm\nT\n.29\nF\n.001\nA\nP(M)\nA\nP(J)\nT\n.70\nT\n.90\nF\n.01\nF\n.05\nMary Calls\nJohn Calls",
+      "source": "ocr",
+      "confidence": 0.9991901972714592,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 120,
+      "text": "Bayesian Network for Alarm Domain\n=P(J ∧ M ∧ A ∧ ¬B ∧ ¬E)\n=P(J|A)P(M|A)P(A|¬B,¬E)P(¬B)P(¬E)\n= 0.9 x 0.7 x 0.001 x 0.999 x 0.998\n= 0.00062\nWhich indicates that it have very less probability of occurrence which can't express these uncertainty with linguistic words. Hence, probabilistic reasoning is used in AI to express uncertainty.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 121,
+      "text": "3.6 Fuzzy Logic: Membership Functions, Fuzzy Inference Systems\nFuzzy logic: It is a form of knowledge representation suitable for notions that can't be defined precisely but which depend upon their contexts. A way to represent variation or imprecision in logic\nFuzzy means \"not clear, distinct or precise or blurred\". It is a concept of partial truth, where truth value may range between completely true or completely false.\nIn contrast with traditional logic theory where binary sets have two valued logic (True/False), fuzzy logic variables may have value that ranges in degree from 0 to 1.\nFuzzy logic is a form of multi-valued logic.\nFuzzy logic reflects how people think. It attempts to model the sense of our decision making and our common sense.\nIn 1965 Lotfi Zadeh, published his famous paper \"fuzzy sets\".\nZadeh extended the work on possibility theory into a formal system of mathematical logic and introduced a new concept for applying natural language terms. This new logic for representing and manipulating fuzzy terms was called fuzzy logic\nExample: Temperature, Height, Speed, Distance, Beauty\nMotor is running really hot.\nTom is a very tall guy.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 122,
+      "text": "Fuzzy Learning\nTraditional Logic: Traditional Boolean logic uses sharp distinctions. For instance: Tom with height 181cm is tall. If we draw a line at 180 cm, David with height 179cm is small. Is David really small?",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "122_embedded_image",
+      "text": "Degree of Membership\nDagree of\nMembership\nCrisp Sets\nName\nHeight, cm\nCrisp\nFuzzy\n1.0\nChris\n208\n1.00\n0.8\n1\n0.6\nMark\n205\n1\n1.00\n0.4\nJohn\n198\n1\n0.98\n0.2\nTom\n181\n1\n0.82\n0.0\nDavid\n179\n0\n0.78\n150\n160\n170\n180\n190\n200\n2\nHeight, c\nMike\n172\n0\n0.24\nDegree of\nMembership\nFuzzy Sets\nBob\n167\n0\n0.15\n1.0\nSteven\n158\n0\n0.06\n0.8\n0.6\nBill\n155\n0\n0.01\n0.4\nPeter\n152\n0\n0.00\n0.2\n0.0\n150\n160\n170\n180\n190\n200\n21\nHeight, cn",
+      "source": "ocr",
+      "confidence": 0.9967839340620404,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 123,
+      "text": "Crisp Vs Fuzzy Logic",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": "123_embedded_image",
+      "text": "0\n0|1\n1\n0 0\n0.2\n0.4 0.6 0.8\n(a) Boolean Logic.\n(b) Multi-valued Logic.",
+      "source": "ocr",
+      "confidence": 0.9733323454856873,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 124,
+      "text": "Fuzzy Learning\nIn fuzzy theory, fuzzy set A of universe X is defined by function μ A (x) called membership function of set A.\nμ A (x) : X -> [0,1] , Where,\nμ A (x) = 1, if x is totally in A\n= 0, if x is not in A\n0 < μ A (x) < 1, if x is partially in A.\nFor any element x of X, membership function μ A (x) equals the degree to which x is an element of set A. This degree ranges from 0 to 1, represents degree of membership, also called membership value of element x in set A.\nμ A (x) -> [0,1] the membership function of A.\nμ A (x) ε [0,1] is the degree of membership x in A.\nA fuzzy variable is often denoted by its membership function.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 125,
+      "text": "Fuzzy Inference System\n\nFuzzy inference(reasoning)is the actual process of mapping from a given input to an output using fuzzy logic.\nFuzzy inference systems have been successfully applied in fields such as automatic control, data classification, decision analysis, expert systems, and computer vision.\nBecause of its multi-disciplinary nature, the fuzzy inference system is known by a number of names, such as\nfuzzy-rule-based system,\nFuzzy expert system,\nfuzzy model,\nfuzzy associative memory,\nfuzzy logic controller,\nand simply fuzzy system.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 126,
+      "text": "Fuzzy Inference System",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 127,
+      "text": "Fuzzy Inference System\nThe steps of fuzzy reasoning (inference operations upon fuzzy IF-THEN rules) performed by FISs are:\n1. Compare the input variables with the membership functions on the antecedent part to obtain the membership values of each linguistic label. (this step is often called fuzzification.)\n2. Combine the membership values on the premise part to get firing strength (degree of fulfillment) of each rule.\n3. Generate the qualified consequents (either fuzzy or crisp) or each rule depending on the firing strength.\n4. Aggregate the qualified consequents to produce a crisp output. (This step is called defuzzification.)",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 128,
+      "text": "Fuzzy Inference System\nKnowledge Base\nThe rule base and the database are jointly referred to as the knowledge base.\na rule base containing a number of fuzzy IF-THEN rules;\na database which defines the membership functions of the fuzzy sets used in the fuzzy rules\nFuzzifier\nConverts the crisp input to a linguistic variable using the membership functions stored in the fuzzy knowledge base.\nInference Engine\nUsing If-Then type fuzzy rules converts the fuzzy input to the fuzzy output.\nDefuzzifier\nConverts the fuzzy output of the inference engine to crisp using membership functions analogous to the ones used by the fuzzifier.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 129,
+      "text": "Fuzzy Inference System\nExample: Air Conditioner Fan Speed Controller\nStep 1: Crisp Input\nTemperature = 22°C\nStep 2: Fuzzification\nMembership functions for temperature are:\nCold: peaks at 10°C & zero by 20°C\nWarm: peaks at 22°C & spans 15°C-30°C\nHot: peaks at 35°C & zero below 28°C\nFor input 22°C:\n\nSo, 22°C is 70% warm and 20% hot.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 130,
+      "text": "Fuzzy Inference System\nStep 3: Rule Base Evaluation\nExample rules:\nRule 1: IF temperature is Cold, THEN fan speed is Low\nRule 2: IF temperature is Warm, THEN fan speed is Medium\nRule 3: IF temperature is Hot , THEN fan speed is High\nFiring strengths:\nRule 1 fires at 0.0 (Cold = 0.0)\nRule 2 fires at 0.7 (Warm = 0.7)\nRule 3 fires at 0.2 (Hot = 0.2)\nEach rule clips or scales its output fuzzy set by its firing strength. Rule 2 clips \"Medium fan speed\" at 0.7; Rule 3 clips \"High fan speed\" at 0.2.\nStep 4: Aggregation\nAll the clipped output fuzzy sets are combined into one composite fuzzy output shape by taking the union (maximum) of all the clipped sets at every point. Aggregated output = max(Rule1_output, Rule2_output, Rule3_output). The result is neither fully Medium nor fully High, but a blend reflecting the input.\nStep 5: Defuzzification\nTherefore, the result is Fan speed = 55%.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 131,
+      "text": "Real-World Applications of FIS",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    },
+    {
+      "page": 132,
+      "text": "References\nE. Rich and Knight, Artificial Intelligence, McGraw Hill, 1991.\nD. W. Patterson, Artificial Intelligence and Expert Systems, Prentice Hall, 2001.",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    }
+  ]
+}

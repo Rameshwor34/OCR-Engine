@@ -1,0 +1,212 @@
+{
+  "document": "C:\\Users\\LENOVO\\Desktop\\ocr_engine\\ocr_tests\\diagrams\\circuitplusalgo.pdf",
+  "source_type": "pdf",
+  "total_pages": 20,
+  "average_confidence": 0.9261739743010814,
+  "failed_pages": [],
+  "low_confidence_pages": [],
+  "processing_time": 105.91526119999617,
+  "cache_hit": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "INTERFACING OF INSTRUMENTATION SYSTEM\nMicrocontroller\nMicroprocessor\n*General purpose\nxSpecial purpose\n× CPU only\n*CPU, +imers, I10. ports, ADC,\nDAC.RAM.ROM\n*Designer can set Ito, memory,\n* All: components: are set\ntimers etc\n*GHz range speed\n* MHz range speed\n*Expensive\nxCheap\n* More power hungry\nxLess power hungry\n*Slower access times\nfaster. access time\n*Block diagram of Microprocessor\nMicroprocessor\nALU\n→ Output Device\nInpu+ Device →\nControl Unit\nRegister Array\n↑\nMemory Unit\n* Block diagram of Micoocontroller\nCoonter\nROM\nRAM\nInterropt Control\n-inputs\nTimer 0\nCPU\n↑↑\nBus\nLOSC\nIlo Ports\nSerial\nControl\nPolt\n↑↑1↑↑",
+      "source": "ocr",
+      "confidence": 0.9478312988172878,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.8175488999986555
+    },
+    {
+      "page": 2,
+      "text": "#Common Microcontrolles families\nxArckuect\n*ARM Cortex M\n-32-bit RISC\n- Low power.\n-Scalable. (Mo, M3, M4, M7, M33)\n-Real-time capable:\n-Excellent peripheral support\neg STM38, XMC4000, NXP, LPC, TI Tiva\nAVR\n-8-bit R1SC\n-High code efficiency\n- Popolar with hobbyists and education\nSome industrial use\n-eg ATMega328, ATtiny Microchip (Atmel)\n8051\n- CISC, Harvard architecture..\n-Simple instruchon set\n-long ife cycle\n-eg Intel (orginal). Sicon tabs, Nuvoton, Amel STC\nPIC\n- RISC architeature\n-Extensive peripheral variety\n- Available in 8/16/32 bit families\n-eg. PIC8 PIC16. PIC32",
+      "source": "ocr",
+      "confidence": 0.9464157891273498,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.669827499994426
+    },
+    {
+      "page": 3,
+      "text": "Commonly Used Microcontrollers\nSTM32(ST)\n-Core: : Cortex-MO/M4/M7\n-Boards: Nucleo, Discovery\nFeatures: High performance; low power, rich I10\nArduino (Atmega328)\nCore : AVR /Cortex-MOt\nBoards: UNO R3, UNOR4., Nano, Porrenta\neatures: Easy to use, large ecosystem\nses : Education, Rapid prototyping\nP 32\n: Xtensa LV6 / RISC-V\nards : ESP32 Devkit, ESP32-53\natures: Built in Wi-Fi + BLE\nses : Iot, Wireless instrumentaition\naspberry Pi 415\nCore : Cortex - A72 / A76\nBoards: Pi 5, Compute Module 4\nFeatures: General purpose Linox platform\nUses : HMI Gateways, Edge computing\nGualcomm GRB / Snapdragon\n- Core : Cortex A+ Adreno GiPU\n- Boards: RB5, Dragon Board\n-Features: High performance, Al accelerator\nucec : Autonomous sustems robotics",
+      "source": "ocr",
+      "confidence": 0.9607791638374329,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.503904299999704
+    },
+    {
+      "page": 4,
+      "text": "Selectton Criteria\n* Performance Criteria\n- Processing speed (clock frequency):\n- Instrucrion Set Architecture (ISA). (eg COrtex-MO;M3., M4)\n-Need of Hoating Point Unit (FPU)\nPeripheral Reguirements\n- GiPIO: Number and type (Analgg I Digital)\n-ADC: Resolution and no of channels\n-Available Times and PWM channels\n-Required Communication interface (eg UART, SP1, 12C; USB etc)\n- Presence of specific hardware (eg USB contraller) :\n*Memony Requirements\n-Hlash memory size (program storage)\n-SRAM Size\n(variables 6 stack)\n- EEPROM size (persistent storage).\n* Power Consumphon and Voltage\n*Development Environment and Support\n-Availability of IDEs\n-Availability of software librarles\n- Community and documentation support\n* Cost & Availability\n* Packaging and Physical Constraints",
+      "source": "ocr",
+      "confidence": 0.9598830627358478,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.583269200003997
+    },
+    {
+      "page": 5,
+      "text": "Application in Instrumentation\nData Acquistion Systems (DAS)\nData Logging\n* Embedred Cantral System (open / Closed Loop)\n-PID Control\n- Event based triggers\n* Remote Monitoring and loT\n-Wireless communication using modules\n- Remote sensor nodes with low power, MCUs\nSignal Condition and Processing\n- Digital Altering\n- Calibration\n-Linearization\n4 Industrial Automation.\n4 Smart Systems",
+      "source": "ocr",
+      "confidence": 0.9756406386693318,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.622872100000677
+    },
+    {
+      "page": 6,
+      "text": "Handshaking\nResetSR\n#\n1 serse\nStrobe\nAcknowledgement\n2\nI10\nCPU.\nRead\n1\nV\n110\nBulfer\nData\nSTB\nACK\nData\n8255 Recap\n- Designed to interfare CPU with peripherals\n- 3 I10 Ports\n·Port A (Giroup A)\n· Port B. (Group B)\n·Port C- Split. into Cu (P(u-PC+) (Group A)\nCL (PCo-PC3) (GrouP B)\n- Selection done with AoA1\n01-Por+B .10-Por+C\n11-Control Register\n·00-PorrA\n-Two operational modes\n·Bir Set IReset Mode (BSR)\n· InpotlOu+put: Made. (I10)",
+      "source": "ocr+preprocessed",
+      "confidence": 0.8426483543589711,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 7.64640060000238
+    },
+    {
+      "page": 7,
+      "text": "Used to set and reset bits of: Port C.\n* Format\nD+ D6 Ds Du D3 D2 D1 Do\n0..:x x x Bit Select SIR\nBSR\nNot used Selects bit of PC Set=1\nMode (Gererally set to 0)\nReset-0\nUse BSR Mode to set PC+\n111=Bi+71=set\n=OFH (when seht to conthol register, P(F is set)\nUse BSR Mode to reset PCs\nD7 D6 D5 Da D3 1 D2 D1 Do\n0 x x X 0 1 1.10\nO=Reset\n011=Bit3\n= 06H (When sent to control register, P(s is reset)",
+      "source": "ocr",
+      "confidence": 0.9089180301217472,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.076447900006315
+    },
+    {
+      "page": 8,
+      "text": "#Il0 Mode\nSers inputo, out put and mode for all ports\n* format\nD.\nDo\n\nGroup A Mode\nPort A Port Cu Group B\nPort B. Port CL\nIlD Mode\n00-NodeO\nmode\n1.= Input\n13lnput\nO-ModeO\n01-Model\n0-Output\n1x-Mode2\n0=0u+put\n1-Model\n* Mode O!\n- All ports used as simple I10\n-Port C can be used as one 8-bit port or two H-bit ports\n*Mode L:\n-Port A and B as I10 with handshaking\n-Some pins of port C. work as handshaking lines\n- Input Mode\nPA7\n←Ailp\nIBF-Input Buffer Status\nINTEA PÃO\nINTE - Interrup+ Enable\nPCy ← STBA\nINTR-Interrupt Request\nPC5→IBFA\nPC3 →INTRA\nINTEB\nStatus Word (on port C)\nPC2 ← STBB\n→1BFB\nPC1\nPC7\nPC6 PCg PC34 PC3 PC2 PC.\nPCo\n→INTRB\nPCo\n10\nIIO IBFA INTEA INTRA INTEB IBFB INTRB\nPB7\n←Bilp\nPÃO\nPC6,PCG →I10",
+      "source": "ocr",
+      "confidence": 0.9121513424011377,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.3352756000022055
+    },
+    {
+      "page": 9,
+      "text": "Defe.\nrece\nOutput Mode\nPA7\n→A olp\nOBF - Output Buffer Staros\nPÃO\nINTEA\nINTE - Interrupt Enable\nPC+→OBFA\nINTR-Interrupt Request\nDC6 ←ACKA\nPCsS→INTRA\nINTEB\nStatus Word (on port.C)\n→OBFo\nDC1\nPC2\n←ACKB\nPC+ PC6 PCs PC4 PC3 PC2 PC1: PCo\nPCo\n→INTRB\nOBFA INTEA I1O. I1O INTRA INTEB OBFB INTRB\nPB7\n→B olp\nPBO\nPCu, PCs → I10\nMode 2!\nOnly Port A is used with handshaking and acknowledgemer\n- Port B is nor used\n- Port C handles handshaking and acknowledgement signal",
+      "source": "ocr",
+      "confidence": 0.9154664008848129,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.912296599999536
+    },
+    {
+      "page": 10,
+      "text": "ind control words for\nort A OlP → Mode 1\nort B OlP → Mode O\nOrt CL → OlP. Port Cu→ OIP\naomaob\n10100000=AOH\nPart A Olp → Mode O\nPorr B Olp → Mode O\nPort Ctalp Port Cu llp\n10001000=88H\nPort A I/P → Mode 1\nPor B OIP → Mode 1\nPort C. → aUP IIP\n10110100=B41\nCo not specified sox\n1011110X -BCH\nTreat X as 0",
+      "source": "ocr",
+      "confidence": 0.8882015698096332,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.8708098999995855
+    },
+    {
+      "page": 11,
+      "text": "Map adaress as?\n00-A\nclaeseste\nA15 A14 A13 X X X A1} Ao\n01-B\nDate\n(Ib Mapped I6)\nlO-C\n11-CR\na ldentify the port addresses in given figure\nb) Find control word for Mode 0.\nPort A → ilp\nPort B → olp\n(c) Write a program to read Dip switehes and display\nreading from port A to port B\nIO RIN used so\n+5V\nIOR\nIOW\nIl0 mapped I10\nLEDS\n+5V\nEE2 E3\nPB7\nBuffer\nPBO\nA1s\n3:8\n030\nCS 8255A\nAiu\nDecoder\nDID Switches\nA13\nAi-\nPA7\nPÃO\nw\n+5V\nPort Address: A1s Aiy A13} X X X A1} Ao\n0\n1 0 0 0 0 0 → 60H → A\n00 0 0 1→ 61H→B\n0 0 0 1 0 → 62H →C\n0 0 0 1 1 → G3 H→ CR\ni\nO\nRequired control word : 1 0 0 1 × 0 0 0 = 90H\nRequired program:\nMVI A, gOH : Move control word to Acc\nOUT 63H\n: Send control word to CR\nIN 60H\n: Take i/p from port A\nOUTG1H\n: Give olp to port B\nRET\nFor Io mapped IO\nIN→InDUt OUT→ OutDut.",
+      "source": "ocr",
+      "confidence": 0.8962028741331424,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.596337499999208
+    },
+    {
+      "page": 12,
+      "text": "Write BSR control word subroutine to set PC7 ond: PCS\nand reset them after 10 ims\nA7\nA6-D0\nAo-\nAi\nA5-0\n8255A\nTOR\nA4->0-\nIOW-\nA3 D0\nCS\nA2-D0\nFinding all necessary control words\nSe+ PC+ Oxxx:1 1 11= OFH\nSerPC3\n0x×x0111=07H\nReseA PCF O×××1110=OEH\nReset PC30×XX O 1 10=06H\nPort addresses are: A+ A6 A5 An A3 A2 Ai Ao\n0 0 0 0 0 0 0 → 80H → A\n0 0 0. 0 0 01 → 81H →B\n1 00 00010→82H→C\n1000.00 11→83→CR\nProgram:\nMVI A, OFH\nSer PC7\nOUT 83H\nMUI A,OFH\nSet PC3\nOUT 83H\nCALL DELAY\nI Delay subroutine\nMVI A, 06H\nReset PC3\nOUT 83H\nMUI A,OEH\nT Reser PC7\nOUT 83H\nRET",
+      "source": "ocr",
+      "confidence": 0.9179318968842669,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.399805200002447
+    },
+    {
+      "page": 13,
+      "text": "16 Aiu ...A1 Ao\nMemory Mapped I/0)\na) Identity port address\nb) Identity Mode o contiol word for\nA&ca→ olp\nB&Cu→1/P\nc) Write a program to read the Dif soitehes and display\nreading from poit B at port A and form Port C\nto Port Cu\n+5U\nPA-PAO\nBuffer\nA15->0CS\nPC7-PCy\nAi\n'Buffer\nAo\nPC3-PCo\nMEMW\nPB7-PB0\nMEMR\n王\n→Memory Riw used sot\n+5V\nMemory mapped I10\nPort Address: A1s A1} A13 A12 A11 A10 Ag A8 A+ A6 A5 A3 A2 A1 Ao\n8000H→1 0 0 0 0 0 0 0 00 0 0 0 00→A\n8001H→1 0 0 0 0 0 0 0 0 0 0 0 0 0 1→B\n8002H→1 0 0 0 0 0 0 0 0 0 0 0 0 10→C\n8003H→1 0 0 0 0 0 0 0 0 0 0 0 0 11→ CR\n→83H\nControl Word: 1 0 0 0 0 0 1 1\nGr A A Cu Gir B B C\nMO Olp olp MO ilp ilp",
+      "source": "ocr",
+      "confidence": 0.890966031481238,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.285592200001702
+    },
+    {
+      "page": 14,
+      "text": "CIASSMATe\nDate\nPage\nrogram\nMVI A.83H\n: Move Control word to Acc.\nSTA 8003H\n: Send control word to CR\nLDA 8001H : Take ilp from B\nSTA 8002H : Give olp to A\nLOA 8002H\n: Take IP from C : Let\nC=11111111\nANI OFH\nAND=00001111\n00001111\n(Removes Cu data)\nRLC\n-00011110\nRLC\n←00111100\nRLC\n←01111000\nRLC\n←l11\n0.0.0 0 (CL. data transferred Cu)\nSTA 8002H\n: Send Cu data to be displayed\nHLT\nFor memory mapped I10\nLDA-Input\nSTA-Output",
+      "source": "ocr",
+      "confidence": 0.9565242119133472,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.349475399998482
+    },
+    {
+      "page": 15,
+      "text": "PCO+ PC6 PC5 PCu;PC3 PC2 PC1 PCo\nclcsmate\nI10 I10 IBF INTEA INTRA INTEB OBFB INTRB\nDete.\nFoCe\nFrom ilp mode\nFrom olp mode\nBelow mentloned figure shows an interfacing circuit usinig\n8255A in Mode L.\nPort A is designated as input port for keyboard with interrupt Il0\nPort B is designated as the ocitput port of printer with status check\na) Find port addresses by decoding the logic\nb) Determine control word\nc) Determine BSR to enable INTEA.\nd) Determine masking byte to verify oBF line in status check I10\ne) Write subroutine to accept character from keyboard and\nsend character to printer.\nD7\nPA7-PA0\n← from key board\nData\nDo\nBUS\nPCu STBA From kb\nA7\nCS\nPC5→1BFA To kb\n8255A PC3\n→INTRA. TOMP\nA\nPC1\n→ OBFB To printer\nAo\nPC2\n← ACKB A From printer\nIOR\nIow\nPB7-PB0 → To: printer\n) Port addresses are: A+ A6 As Au A3 A2 A1 Ao\n1 1 1 1 1 1 O O → FCH → A\n1 1 1 1 1 1 0 1 → FDH → B\n1. 1 1 O →FEH→ C\n1→FFH→D\nb) Control Word: 1.011 ×10× = B6A B4H\nGAAPR\nco B\nc) BSR to Set INTEA! 0000 1001 = 0gH\nSetc Pru",
+      "source": "ocr",
+      "confidence": 0.9244965749482313,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.952567300002556
+    },
+    {
+      "page": 16,
+      "text": "() BSB t0\nd) Masking to check OBF{: ×××× X× OBFB×.\nAND+O MASK= 0000 00 10 = 02H\ne) Program:\nMVI BA, B4H\n: Send control word to Acc\nOUT FFH\n:Send control word to CR\nMVI A,OgH\n: Set INTEA (DCu):\nkeyboard uses interrupt so\nOUT FFH\nIvia BSR\nINTEA should be on\nEI\n: Enable Interropts\nCALL READ\nReadCharacter\nCALL PRINT\n!Dis'play Character\nHLT\nREAD: IN FCH Read port A\nMOV C, A\n! Sowe character\nRET\nPRINT: IN FEH\nRead. port. C\nSince printer uses status chack\nANI O2H\n∴Mask OBFB\nWe have to keep looping and\nfind when buffer is empty\nJZ PRINT\n:Loop if buffer full\n(ie OBF =1)\nMOV AIC\n! Ger character\nOUT FOH\n: Send character to port B\nRET",
+      "source": "ocr",
+      "confidence": 0.9535289064049721,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.397950499995204
+    },
+    {
+      "page": 17,
+      "text": "Interfacing\n8-bit ADC using Status Check.\nBoffer\nAnalog\nD7\nD7\nInput\nDigiial\nADC\nData\nolp\nBUS\nDo\nDo\nA7\nSTART\nDR\n9\nBufler\nEE2E3\nIONN\n82H\nA2\n02\n1心\nA\n81H\n8\nOr\n3\n5\nAo\n00\n80H\n44\n0\nIOR-\nTART → When LOW StartS DATA CONVERSION\nR → WheN LOW DATA CONVERSION FINISHED\nogram\nAccumulator is initially O0H\n99\nOUT 82H : Sends O to START → Conversion begins\nEST: IN 8OH : DR → Do of Accumulator\nRAR\n:DR→Carry Register\nJC TEST : Loop until DR is D.\nIN 81H : Read data output\nRET",
+      "source": "ocr",
+      "confidence": 0.9077126922047868,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.326197300004424
+    },
+    {
+      "page": 18,
+      "text": "Interfacing 8-bit ADC vsing Interrupt\n+5V\nlouF\nVcc\nVin(+)\nVin(+)\nDB7\nVin(-)\nDB6\nAGND\nDB5\n二\nADC\nDBy\nDGND,\nDB3\nR=10K\nf=1\nCLKIN\nDBz\n1.1RC\nC=120pF=\nDB1\nOBO\nVREF12\nINTR\nOTo8085RST6.5\nRD\nCS\nWR\nMEMW MEMR\nAis\n* Program\nOnce data is converted ADC gives Interupt to 8085\nLOA 8000H\n! Read datal\nMOV M,A\n:Move to M\nINX H\n:Next memory logation\nSTA 8000H\n:Start next Conwersion\nEI\n: Enable interrupts\nRET",
+      "source": "ocr",
+      "confidence": 0.9303536660141415,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.103191299996979
+    },
+    {
+      "page": 19,
+      "text": "erfacing 8-bit DAC\n1-Dutpu+ Range Control\n16-Compensation\n+5V\nVcc\nVcc\n2.5k\nVref\n+Vref\nA1(MSB)\n2.5k\n-Vref\n11.\nun\nIo\nLatch\nRf=5k\nDAC\n.OUT\nVo\n741\n+\nA8(LSB)\nLE DE GND\n16 VEE\n1 GND\n二\n15pF\n-15V\nIOW\nAo\nVref= 5V\nR=Vref D\n⇒ Jo = Vref D\n2n\n2n.R\nfull scale input\n(For 8 bit inpu+\nn=8\n=\n(Decimal equivalent of 111: 11 = 255\n5\nx255\n28.2.5k\n=1.992mA\ntput Vollage\n0=IoRF=9.961V~10V",
+      "source": "ocr",
+      "confidence": 0.9319283784704006,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.716293099998438
+    },
+    {
+      "page": 20,
+      "text": "MVI A, OOH\nDTOA: OUT FFH\nMVI B, COUNT\nDELAY: DCR B\nJNZ DELAY\nINR A\nJMP DTOA\nMUI A,80H\nOUT CR\nMVI A, OOH\nLL: OUT PORT A\nINR A\nCPI FFH.\nJNZ L1\nL2: OUT PORT A\nDCR A\nJNZ L2\nJMP LL",
+      "source": "ocr",
+      "confidence": 0.9558986028035482,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.7461210999972536
+    }
+  ]
+}

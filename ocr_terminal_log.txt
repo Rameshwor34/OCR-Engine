@@ -1,0 +1,25 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20260713025856
+Username: DESKTOP-2490UBH\LENOVO
+RunAs User: DESKTOP-2490UBH\LENOVO
+Configuration Name: 
+Machine: DESKTOP-2490UBH (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\LENOVO\AppData\Local\Programs\Microsoft VS Code\4fe60c8b1c\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 3052
+PSVersion: 5.1.26100.8655
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8655
+BuildVersion: 10.0.26100.8655
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is ocr_terminal_log.txt
+PS C:\Users\LENOVO\Desktop\ocr_engine>
+(.venv) Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20260713025914
+**********************

@@ -1,0 +1,24 @@
+{
+  "document": "C:\\Users\\LENOVO\\Desktop\\ocr_engine\\ocr_tests\\faint_scans\\badqualityimage.jpg",
+  "source_type": "jpg",
+  "total_pages": 1,
+  "average_confidence": 0.0,
+  "failed_pages": [],
+  "low_confidence_pages": [
+    1
+  ],
+  "processing_time": 0.3310618000032264,
+  "cache_hit": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "",
+      "source": "ocr",
+      "confidence": 0.0,
+      "confidence_tier": "low",
+      "status": "success",
+      "error": null,
+      "processing_time": null
+    }
+  ]
+}

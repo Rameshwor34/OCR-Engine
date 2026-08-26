@@ -1,0 +1,142 @@
+{
+  "document": "C:\\Users\\LENOVO\\Desktop\\ocr_engine\\ocr_tests\\clean_handwriting\\clean_handwritten.pdf",
+  "source_type": "pdf",
+  "total_pages": 13,
+  "average_confidence": 0.9412417082774103,
+  "failed_pages": [],
+  "low_confidence_pages": [],
+  "processing_time": 68.87006319999637,
+  "cache_hit": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "(d) fseek(p, 10l,0\nskipped\nb) fseek (p, 5L, 1)\npointer position is skipped 5 bytes forward to current position\nc) fseek(p, -5L,1)\nfrom current position.\nChapter 10-\nRecent Trends in Programming\nIntroduction to Object Oriented Programming\nObjecd Oriented approach was started to overcome the limitation\nof earlier programming approach.\nIt is popularly known as OOp\nIis used to develop reliable and reuseable software\nTo e insorpate user's demand and enbancement in seftware with\no complex system oop was introduced.",
+      "source": "ocr",
+      "confidence": 0.970828115940094,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.476749200002814
+    },
+    {
+      "page": 2,
+      "text": "Machine Language 10010001000\nAssemby language Move SUB HALT\nProcedure Oriented Programming\nint sum ( int nint y)\nreturn (a+b);\n3\n井\nObject oriented programming\nclass student\n2\nprivate多:\nchar name[25];\nPublic:\nvoid display ();\ny:\nNatural language processing\nFind the sum of all numbers\nFig: Phase of program/software development\nObjects are the entities that can be uniquely identified\nfrom others . Object has their own unique identity\nObject has and found every where\nIn real world sustem, everything exists in the form\nof objects for example desk, bench I blackboard,\nstucdent, teacher, car, free etc are obiects. Everu abierf.",
+      "source": "ocr",
+      "confidence": 0.9030002740522226,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.8349339999986114
+    },
+    {
+      "page": 3,
+      "text": "Date-\nPage\nsecond it's behaviour we call function\nProcedure Oriented Programming\nprocedure or function\nIn Pop, prorrty is given on function rather t than data\nwhen a program becomes larger it is then broken into number\nof functions which are supposed to be written to accomplish\nspecific task\nThe pop can be dliagramatically represented as follows\nNain Function\nFunction 1\nFunction 2\nFunction 3\nFunction 9\nFunction 5\nFunction 6\ndoes not model real world sity",
+      "source": "ocr",
+      "confidence": 0.9766075942251418,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.5980893000014476
+    },
+    {
+      "page": 4,
+      "text": "Characterstics of POP\nA large program i8 broken down in small manageable\nprocedures or function\npop focus on procedure or function rather than dato\nFor sharing a common data among different functions\nthe data is made global.\nSince global data or variable are transferred from\nfunction to function, during the course of transtermation\nthe global data may be altered by the function.\nThe program design of pop follows methodolagy\ntop-down methodology.\n11.7 #\ni\nExplain the limitations of pop\nC\nObject Oriented Programming (0op)\nThe errors faced in Pop approach are the motivating\nfactors in the invention OOp.\nIn oop data are treated as a critical element in\nst\nthe program and restrict freely trans mferation of\nf\ndata around the system.\nif\nInstead, data are associated with functions that\n{\noperates on it and protect it from the accidental\nmodification outside the function.\n3\npr\ninto entities called objects and then built data\ns\nand funcion ground them.\np\nData of one object are accessible only by the\nan\nS\nfunction belonging to that with the object but\nf\nfunction of one object may access the function of",
+      "source": "ocr",
+      "confidence": 0.9352610491216182,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.010351800003264
+    },
+    {
+      "page": 5,
+      "text": "Date.\nPage\nObject B\nObject A\nLData\nDqta\nFunction\nFunction\n↑\n↑\nObjectC\nbata\nFunction\ninclude<stdio·h>\nint main()\nstruct employee\nchar empName [20]J;\nint age;\nfloat salary;\n2\ntruct employee empi\nFILE * fptr;\nfpir= fopen (\" d llemployee dat\", \"wb\");\nf(fptr==NUIL)\nprinif (\"Error\");\nexit(1);\n3\nprintf(\" Employee Nome: t\");\nscanf (\" I s\", emp emp Name);\nprinif (\" Employ ee age & salary:\");\nscanf (u 1.d 1.f\", & emp age, & emp salary);\nfwritec &emp,size of(emp), 1, fptr);",
+      "source": "ocr",
+      "confidence": 0.9327780939638615,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.7310906000057
+    },
+    {
+      "page": 6,
+      "text": "5\n( dtund=0)\nPn d un\n5\ndlose(tph).\neturn 0i\nocedure Oriented Programming\nObject Oriented Programming\n(POP)\n(60p)\nphasis is given on procedure or\n1) Emphasis is given on data.\nnctions.\ngrams are divided into\n2) programs are divided into\noctions\nobjects.\now top - down appro ach\n3) Follow bottom-up approach\nprogram design\nprogram design.\nerally data cannot be hidden\n4) Data can be hidden so that\nnon-member function cannot\naccess them.\nDesnot mo del the real world\n5) It models the real world probl\nem perfectly.\nvery well.",
+      "source": "ocr",
+      "confidence": 0.9224303416137037,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.659503399998357
+    },
+    {
+      "page": 7,
+      "text": "Date.\nPage\nDota move from functionto\n6) Data and function are tied\nfunction.\ntogether. Only related function\ncan access them\nMaintaing and enhancing\n3) Maintaining and enhaning\ncode is difficult\ncode is easy.\nCode reusability is still\n8) Code reusability is easy.\ndifficult.\nExample: FORTRAN, COBOL,\n9) Example: C++, Java, Smalltalk\nPascal, C. etc\nC# etc\nFeatures of OOP\nObject\nObjects are the runtime entities in oop through which we\nperceive world around us. For example:- automobile are objects\nas they have size, weight, colour as attribute i.e data and\nstarting, pressing the brake, turning the wheel, pressing, acceleraton\npedal etc as operation i.e as function\nEg-\nObject: Student\nData: Name\nroll\nmarks\nFunction\nTotal()\naverage\ndisplay()",
+      "source": "ocr",
+      "confidence": 0.9750693615745095,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.864794299995992
+    },
+    {
+      "page": 8,
+      "text": "atatype implemented as class\ne th of class employee. similarly bus, car, jeep etc are\nmilarly bus, object of vechile\nspecifies what data and function will be included in object\nthat class\nClass:- Student\nData members: Name\nroll\nmarks\nInction members: Total()\nAverage().\ndisplay()\nclass de\nC++ class:- A class declaration is syntatically similar to\nstructure class. Classes contains data as well as functionie\nass con be termed as dota member along with member function.\ne binding of data members and function together using unit a\nngle unit is called. encapsulation.\ne format of dedaring class is as follows!-\nclass class_name\nPrivate!\ndata ty pe data1;\n11..",
+      "source": "ocr",
+      "confidence": 0.9623218852540721,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.978411600000982
+    },
+    {
+      "page": 9,
+      "text": "public-\nreturntype functionname (datatype argument list);\n11\nYi\neg:- Class Sample\nAccess specifier\nF Privates:\nint d1, de;\nPublic\nvoid setdatalint d1, int d2)\nd1=data1;\nd2=data2;\ny.\nYi\nThe class definition start with key word class followed\nby class name\nhe body consists of declaration called as members.\nhese members are normally grouped into sections:Private,\npublic or Protected called as access specifier or\nvisibility level label.\nThe member declared in Private section are hidden\nfrom other part of the program and are visible\nby the member funotion within the class.\nthe public access specifier allows function or data\nmember in public section to be accessible to other\npartof the program too\nWhen access specifier are not specified members will\nbe privote by default",
+      "source": "ocr",
+      "confidence": 0.9242619467633111,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.631845200005046
+    },
+    {
+      "page": 10,
+      "text": "Date-\nPage\nc) Abstraction\n→ Abstraction feature of oop hides the internal details of how\nany object does it job work. It only provides the interface to\nUse the surface that the object provides\nd) Encapsulation\n→ The mechanism of combiring data and function together intoa\nsingle unit is called encapsulation. It can be considered as protected\nwrapper that prevents the data to being accessed by non-m-other\ncode defined outside the wrapper.\ne) Inheritance\nIt is the process of creating new classes based on existing class.\nThe new class acquires the feature from the existing class and\nadd more feature in it\nParent class Parent feotures)\nBase/super class\nParent features\nchild clas\npenvelsub cs\nild ature\n) Pism\nT aa\nibibb\nFor example: + symbol is used for arithmetic operation bet\n2 numbers , complex number that has real and imaginary\nport as number Example of poly morphism in oop is\nOperator overloading, function overbading.",
+      "source": "ocr",
+      "confidence": 0.914370208978653,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.040546500000346
+    },
+    {
+      "page": 11,
+      "text": "Reusability\nC-programming\nC++ programming\nIt follows procedural approach 1 It follows object oriented\nof program development\napproach of program development\nC-application are faster\n2)Ct+ application 1s slower to\nto compile than C++\ncompile than c\nC has comparitively weaker 3)(t+ has comparitvely stronger\ntype checking than Ct+\ntype checking thanc\nC-doesnot prsupport\n4) ct+ directly support extension in\nextension in programming.\nprogramming like operator overload\ninheritance, etc.\nC has fewer library function 5) (t+ has larger implementation\nthan c++\nlike GUI & graphics\nClass Methods\nC++ class methods are user-defined function that can be\nused within an instance of the class\ndot(-) notation is used before method names to\ndistinguish them from regular functions\nClass method can be defined in two ways\na) Inside the class\nClass Person\n0",
+      "source": "ocr",
+      "confidence": 0.9586942985653877,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.050811100001738
+    },
+    {
+      "page": 12,
+      "text": "cout~ printf in c+\nend l\nb) outside the class\nsting name;\nPublic:\nclass Person\n{ string name;\nstring get namel)\n{\nPublic.\nreturn name;\nvold(getnamel);\n9i\ny;\n\"Define the method scope resolution(\nint main()\nPerson Ram;\nVoid Person : get nomel)\noperator\ncount << name << endl;\n/ callsthe method\nRam.get_nomel);\n2\n9\nint main()\nPerson Ram;\n/Calls Method\nRam-get_name();\nretum 0;\n3\nWAp to calculate Area and circumference of circle using C\ninclude <iostreamD\ndefine P13.14159\nusing namespace std;\nint main()\nfloat r, a,c;\ncout <<\"Enter radius of circle \"\nCin >>r;\na=Pi*r*r;\nC= 2*P1+Y)\ncout << \"Area of circle= \"<<a;\nCout<<\"Circunference of circle = \" << ci\n3\nreturn0",
+      "source": "ocr+preprocessed",
+      "confidence": 0.9166766066442836,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 10.677708000002895
+    },
+    {
+      "page": 13,
+      "text": "clude<iostream>\ning namespace std;\nass th iteminfo\nPrivate:\nint itemid;\nfloat cost;\nblic:\nvold setdata(int it, float cst)\nint itemid = it;\ncost = cst;\nmain() void showdata()\ncouH <<\"In \"ItemId= \"<< itemid,\nCout <<\"in\" cost= \"<< end, cost<< endl i\nmain()\niteminfo 11, 12;\nis. setdata (55,35.50))\n12-setdata (55s,350.50)j\n4 cout << \"Information about item \";\ni1-showdata()\n12- show data(),\nreturno;",
+      "source": "ocr",
+      "confidence": 0.9438424309094747,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.313575000000128
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "document": "C:\\Users\\LENOVO\\Desktop\\ocr_engine\\ocr_tests\\math_notes\\math_heavy.pdf",
+  "source_type": "pdf",
+  "total_pages": 12,
+  "average_confidence": null,
+  "failed_pages": [],
+  "low_confidence_pages": [],
+  "processing_time": 0.202898900002765,
+  "cache_hit": false,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Numerical Methods\nNumerical Integration\nJ. R. Shrestha\nMarch 2025\nInstitute of Engineering,\nTribhuvan University, Nepal",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.011850800001411699
+    },
+    {
+      "page": 2,
+      "text": "Formulae ...\nTrapezoidal Rule\nZ xn\nx0\ny(x) dx = h\n2\n\u0014\u0000y0 + yn\n\u0001\n+ 2\n\u0000y1 + y2 + · · · + yn91\n\u0001\u0015\nSimpson's 1/3 Rule\nZ xn\nx0\ny(x) dx = h\n3\n\u0014\u0000y0 + yn\n\u0001\n+ 4\n\u0000y1 + y3 + · · · + yn91\n\u0001\n+ 2\n\u0000y2 + y4 + · · · + yn92\n\u0001\u0015\nSimpson's 3/8 Rule\nZ xn\nx0\ny(x) dx = 3h\n8\n\u0014\u0000y0 + yn\n\u0001\n+ 3\n\u0000y1 + y2 + y4 + y5 + · · · + yn92 + yn91\n\u0001\n+ 2\n\u0000y3 + y6 + · · · + yn93\n\u0001\u0015\n1/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.02869250000367174
+    },
+    {
+      "page": 3,
+      "text": "Newton Cote's Quadrature Formula: Derivation\nLet I =\nZ b\na\ny(x) dx\n=\nZ xn=x0+nh\nx0\ny(x) dx\nPutting x = x0 + ph,\ndx = h dp\nat x = x0\n⇒\np = 0\nat x = xn\n⇒\np = n\n∴I = h\nZ n\n0\ny(x0 +ph)dp\nUsing Newton's forward interpolation formula:\ny(x) = y(x0 + ph) = y0 + p∆y0 + p(p −1)\n2!\n∆2y0 + p(p −1)(p −2)\n3!\n∆3y0 + · · ·\n∴I = h\nZ n\n0\n\u0014\ny0 + p∆y0 + (p2 −p)\n2!\n∆2y0 + (p3 −3p2 + 2p)\n3!\n∆3y0 + · · ·\n\u0015\ndp\n= h\n\u0014\np y0 + p2\n2 ∆y0 + 1\n2\n\u0012 p3\n3 −p2\n2\n\u0013\n∆2y0 + 1\n6\n\u0012 p4\n4 −p3 + p2\n\u0013\n∆3y0 + · · ·\n\u0015n\n0\n∴\nZ xn\nx0\ny(x) dx = n h\n\u0014\ny0 + n\n2 ∆y0 + n\n2\n\u0012 n\n3 −1\n2\n\u0013\n∆2y0 + n\n6\n\u0012 n2\n4 −n + 1\n\u0013\n∆3y0 + · · ·\n\u0015\n2/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.01725550000264775
+    },
+    {
+      "page": 4,
+      "text": "Trapezoidal Rule\nPutting n = 1 and taking the curve through (x0, y0) and (x1, y1) as a straight line, second and higher order\ndifferences become zero.\nI1 =\nZ x1\nx0\ny(x) dx = h\n\u0014\ny0 + 1\n2 ∆y0\n\u0015\n= h\n2 [2y0 + (y1 −y0)]\n= h\n2 [y0 + y1] = Area of trapezium ⇒Simple Trapezoidal Rule\nSimilarly,\nI2 =\nZ x2\nx1\ny(x) dx = h\n2 [y1 + y2]\nI3 =\nZ x3\nx2\ny(x) dx = h\n2 [y2 + y3]\n...\nIn =\nZ xn\nxn91\ny(x) dx = h\n2 [yn91 + yn]\n∴I =\nZ xn\nx0\ny(x) dx =\nn\nX\nk=1\nIk\n= h\n2\n\u0002\n(y0 + yn) + 2(y1 + y2 + · · · + yn91)\n\u0003\n⇒Composite Trapezoidal Rule\n3/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.01679560000047786
+    },
+    {
+      "page": 5,
+      "text": "Simpson's 1/3 Rule\nPutting n = 2 and taking the curve through (x0, y0), (x1, y1), and (x2, y2) as a second degree polynomial, third\nand higher order differences become zero.\nI1 =\nZ x2\nx0\ny(x) dx = 2h\n\u0014\ny0 + ∆y0 +\n\u0012 2\n3 −1\n2\n\u0013\n∆2y0\n\u0015\n= 2h\n\u0014\ny0 + ∆y0 + 1\n6 ∆2y0\n\u0015\n= 2h\n6 [6y0 + 6(y1 −y0) + (y2 −2y1 + y0)]\n= h\n3 [y0 + 4y1 + y2] ⇒Simple Simpson's 1/3 Rule\nSimilarly,\nI2 =\nZ x4\nx2\ny(x) dx = h\n3 [y2 + 4y3 + y4]\nI3 =\nZ x6\nx4\ny(x) dx = h\n3 [y4 + 4y5 + y6]\n· · ·\nIn/2 =\nZ xn\nxn92\ny(x) dx = h\n3 [yn92 + 4yn91 + yn]\n∴I =\nZ xn\nx0\ny(x) dx =\nn/2\nX\nk=1\nIk\n= h\n3\n\u0002\n(y0 + yn) + 4(y1 + y3 + · · · + yn91)\n+ 2(y2 + y4 + · · · + yn92)\n\u0003\n⇒Composite Simpson's 1/3 Rule\n4/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.018749499999103136
+    },
+    {
+      "page": 6,
+      "text": "Simpson's 3/8 Rule\nPutting n = 3 and taking the curve through (x0, y0), (x1, y1), (x2, y2), and (x3, y3) as a third degree polynomial, fourth and\nhigher order differences become zero.\nI1 =\nZ x3\nx0\ny(x) dx = 3h\n\u0014\ny0 + 3\n2 ∆y0 + 3\n2\n\u0012\n1 −1\n2\n\u0013\n∆2y0 + 1\n2\n\u0012 9\n4 −3 + 1\n\u0013\n∆3y0\n\u0015\n= 3h\n\u0014\ny0 + 3\n2 ∆y0 + 3\n4 ∆2y0 + 1\n8 ∆3y0\n\u0015\n= 3h\n8\nh\n8y0 + 12∆y0 + 6∆2y0 + ∆3y0\ni\n= 3h\n8 [8y0 + 12(y1 −y0) + 6(y2 −2y1 + y0) + (y3 −3y2 + 3y1 −y0)]\n= 3h\n8 [y0 + 3y1 + 3y2 + y3] ⇒Simple Simpson's 3/8 Rule\nSimilarly,\nI2 =\nZ x6\nx3\ny(x) dx = 3h\n8 [y3 + 3y4 + 3y5 + y6]\nI3 =\nZ x9\nx6\ny(x) dx = 3h\n8 [y6 + 3y7 + 3y8 + y9]\n· · ·\nIn/3 =\nZ xn\nxn93\ny(x) dx = 3h\n8 [yn93 + 3yn92 + 3yn91 + yn]\n∴I =\nZ xn\nx0\ny(x) dx =\nn/3\nX\nk=1\nIk\n= 3h\n8\n\u0002\n(y0 + yn)\n+ 3(y1 + y2 + y4 + y5 + · · · + yn92 + yn91)\n+ 2(y3 + y6 + · · · + yn93)\n\u0003\n⇒Composite Simpson's 3/8 Rule\n5/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.016819099997519515
+    },
+    {
+      "page": 7,
+      "text": "Formulae ...\nTrapezoidal Rule\nZ xn\nx0\ny(x) dx = h\n2\n\u0014\u0000y0 + yn\n\u0001\n+ 2\n\u0000y1 + y2 + · · · + yn91\n\u0001\u0015\nSimpson's 1/3 Rule\nZ xn\nx0\ny(x) dx = h\n3\n\u0014\u0000y0 + yn\n\u0001\n+ 4\n\u0000y1 + y3 + · · · + yn91\n\u0001\n+ 2\n\u0000y2 + y4 + · · · + yn92\n\u0001\u0015\nSimpson's 3/8 Rule\nZ xn\nx0\ny(x) dx = 3h\n8\n\u0014\u0000y0 + yn\n\u0001\n+ 3\n\u0000y1 + y2 + y4 + y5 + · · · + yn92 + yn91\n\u0001\n+ 2\n\u0000y3 + y6 + · · · + yn93\n\u0001\u0015\n6/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.01824060000217287
+    },
+    {
+      "page": 8,
+      "text": "Simpson's 1/3 Rule\n7/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.009347100000013597
+    },
+    {
+      "page": 9,
+      "text": "Simpson's 3/8 Rule\n8/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.011689999999362044
+    },
+    {
+      "page": 10,
+      "text": "Boole's Rule\nIn Newton Cote's quadrature formula, putting n = 4 and taking the curve through (x0, y0), . . . , (x4, y4) as a fourth degree\npolynomial, fifth and higher order differences become zero.\nI1 =\nZ x4\nx0\ny(x) dx = 2h\n45 [7y0 + 32y1 + 12y2 + 32y3 + 7y4] ⇒Simple Boole's Rule\nSimilarly,\nI2 =\nZ x8\nx4\ny(x) dx = 2h\n45 [7y4 + 32y5 + 12y6 + 32y7 + 7y8]\nI3 =\nZ x12\nx8\ny(x) dx = 2h\n45 [7y8 + 32y9 + 12y10 + 32y11 + 7y12]\n...\nIn/4 =\nZ xn\nxn94\ny(x) dx = 2h\n45 [7yn94 + 32yn93 + 12yn92 + 32yn91 + 7yn]\n∴I =\nZ xn\nx0\ny(x) dx =\nn/4\nX\nk=1\nIk = 2h\n45\n\u0002\n7(y0 + yn)\n+ 32(y1 + y3 + y5 + y7 + · · · + yn93 + yn91)\n+ 12(y2 + y6 + y10 · · · + yn92)\n\u0003\n+ 14(y4 + y8 + y12 · · · + yn94)\n\u0003\n⇒Composite Boole's Rule\n9/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.016934300001594238
+    },
+    {
+      "page": 11,
+      "text": "Weddles's Rule\nIn Newton Cote's quadrature formula, putting n = 6 and taking the curve through (x0, y0), . . . , (x6, y6) as a sixth degree\npolynomial, fifth and higher order differences become zero.\nI1 =\nZ x6\nx0\ny(x) dx = 3h\n10 [y0 + 5y1 + y2 + 6y3 + y4 + 5y5 + y6] ⇒Simple Weddle's Rule\nSimilarly,\nI2 =\nZ x12\nx6\ny(x) dx = 3h\n10 [y6 + 5y7 + y8 + 6y9 + y10 + 5y11 + y12]\nI3 =\nZ x18\nx12\ny(x) dx = 3h\n10 [y12 + 5y13 + y14 + 6y15 + y16 + 5y17 + y18]\n...\nIn/6 =\nZ xn\nxn96\ny(x) dx = 3h\n10 [yn96 + 5yn95 + yn94 + 6yn93 + yn92 + 5yn91 + yn]\n∴I =\nZ xn\nx0\ny(x) dx =\nn/6\nX\nk=1\nIk = 3h\n10\n\u0002\n(y0 + yn)\n+ 5(y1 + y5 + y7 + y11 + · · · + yn95 + yn91)\n+ (y2 + y4 + y8 + y10 · · · + yn94 + yn92)\n\u0003\n+ 6(y3 + y9 + y15 · · · + yn93)\n+ 2(y6 + y12 + · · · + yn96)\n\u0003\n⇒Composite Weddles's Rule\n10/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.01756050000403775
+    },
+    {
+      "page": 12,
+      "text": "Example\n1. Evaluate\nZ 6\n0\nsin(x) + cos(x) + 5 dx by dividing the interval into a) 6 sub-intervals and b) 12 sub-intervals\nusing:\ni) Trapezoidal Rule\nii) Simpson's 1/3 rule\niii) Simpson's 3/8 rule\niv) Boole's Rule\nv) Weddle's Rule\nand compare the results with actual (exact) solution.\n2. Estimate\nR 5\n2 y(x) dx from the following data using:\ni) Trapezoidal Rule\nii) Simpson's 1/3 rule\niii) Simpson's 3/8 rule\niv) Boole's Rule\nv) Weddle's Rule\nx\n2\n2.5\n3\n3.5\n4\n4.5\n5\ny(x)\n2.06\n2.28\n2.72\n3.29\n3.91\n4.48\n5.0\n11/11",
+      "source": "native",
+      "confidence": null,
+      "confidence_tier": null,
+      "status": "success",
+      "error": null,
+      "processing_time": 0.014416600002732594
+    }
+  ]
+}

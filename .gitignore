@@ -1,0 +1,12 @@
+.venv/
+.venv_paddle/
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+.vscode/
+.idea/
+*.pth
+*.pt
+*.onnx

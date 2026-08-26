@@ -1,0 +1,392 @@
+{
+  "document": "SM handwritten.pdf",
+  "source_type": "pdf",
+  "total_pages": 38,
+  "average_confidence": 0.9057645931164406,
+  "failed_pages": [],
+  "low_confidence_pages": [],
+  "processing_time": 131.83125779999864,
+  "cache_hit": true,
+  "pages": [
+    {
+      "page": 1,
+      "text": "Rameshwor Poudel.\nDate\nNCE080BCT028\nPage No.\nAssignment pyQ\nSimulation and Mode ling 2073 Bhadaa\n1 Explain the different components of system with example.\nSolution\nSystem Components\nEnkty → ine object of interest of a sy stem- An object that\npasses thoough the system. e g: cars, buser in atoaffic syrtem\nAtHolbutes → propeoty /characterssticr of an entity\nActivity → the process that causes change in the system\nEven+ → An instan taneouy accuggence that may change the\nstate of the rystem.\nstate→ collection of vaoables necessary to descoribe the sstem\nat any time,\nExamples\nsystem\nEnôtes\nAttiautes\nActuities\nEvent\nToaffic\nCas,Buses\nSpeed, Distance\nDoiving (Stopping\nAooial,Depaotue\nBank\nCustomers\nBalance,\nDepositing Cash,\nAroical,Depaortoe\nColdit Stary\n(ash Withdrawa)\nCommugicakon\nMessage\nlength, Priooity\nTounsmitting mecage\nMessage Breahdan\nSupermaonet\nCustomear\nShupping list\nlearane\nArrical Depaonue",
+      "source": "ocr",
+      "confidence": 0.9268275380134583,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 5.081465799999933
+    },
+    {
+      "page": 2,
+      "text": "Date\noten\noopa\nPago No.\nWlig* gives a collection of 2a definitions one such\ndefinition is \"A system is a collection of components wheoem\nindividual components coe constrained by connecting\ninterrelatonnips such that the system as a whole fulhills\nsome specific functions in desponse to vaoying demands\"\n- Hence/ system is a collection of ennties that act and\ninteract together toward the accomplishment of some logical\nend (computer, network, communication systemggueving sostemset\nSyitem Envioonment\n-The system enuldonment consists of external factoos that\ninfluence the system but are not paot of it.\n- The changes occugoing outside the syotem that affect the\nsystem is system en uiom ment.\n-Example in a supcomaonct the factors contoolling the\naroival of the customers in the suplomaonet ase outvide the\ninfluence of supermarhet and hence they are the pao\nof envioonment.\nSubstems\nOutput\nInout\n12\nSystem\nEnviaonment",
+      "source": "ocr",
+      "confidence": 0.8983445873966923,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.274727599999096
+    },
+    {
+      "page": 3,
+      "text": "Udic\nhe\nPaga No.\n\nTypes of Activities\nOn the basis of place of occuodence:\nEndogenous Activities →activities occuroing within the\nsy stem. Example: pachaging,cheque cleaoing,et.\nExosenous Activities activities occuoring between\nthe system and the envroonment. Example : Arosving customers.\nOn the bavis of its effect:\nDeteoministic Activities → the outcome of the activiry can be\ndescoibed completely in tHoms of its input. Example!\nSwitch off = no lights.\nNon-Deteministic. (Astochastic) Activities the effect of\nthe activity vany randomly over vagiour possible ounome. The\nrandom outcome can be mecruded and desco bed in the form\nof poobability distoibution. Example: Pouer failuse",
+      "source": "ocr",
+      "confidence": 0.8849797281954024,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.725732599999901
+    },
+    {
+      "page": 4,
+      "text": "Date\nPage No.\nAduantages of simulation\nhaving the system ar all for example the wind tunnel tessig\nof the model of an ceroplane does not dequroe a full sired plane\n- In many situations expcoimentng with actmal system may\nnot be possible at all. for edample, it s not possible to\nconduct experiment tostudy the behavior of a man on the\nsurface of mcon. in some other siruations, even if expcoimentation\nis possi ble, it may be too costly or oishy.\n-In the aeal sy stem the changes we want to study may tane place\nfoo slow ly oo tuo fast to be obseo ved conveniently. computer\nsimulation can compoer the perfoomance of a system over\n- Conuegsely (in systemy line nucicar deactoos whede millions\nof cuents rane place per secon d, simulation can expand the\ntime to sequided level.\n-Through simulation, management can foresce. the difficultier\nand botHenecas, which may come up due to the introduction\nOf new enachines, equipment and proce sses. It thus eliminates\nthe need of costly toial and eroor methdd of toging out the\nnew conceprs.\n-Simulation mudels ase compaoatively flexible and can be\nmodified to accommodate the changing envionment to the\ndeq( situation.\n- Extensive computer softwase pachages ase quailable,\nmahing it veoy convenient to ure fuirly sophisticaed simulation moddls\nbefore they ase allowed to handle real planes.",
+      "source": "ocr",
+      "confidence": 0.9548665881156921,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.2803571000004013
+    },
+    {
+      "page": 5,
+      "text": "Paga No.\neg\nDisaduantages of simulation\n- Model building dequider special taining. It is an aot that o\nlearned ocg time and through expeosence. fistheamose, if two\nmodels age constructed by two competent individuals, they may\nhave similantier, but it is highly unlihely that they will be\nthe same\n-Simulation results may be difficult to inteopoet. since most\nsimulgtion outputs ase essentially oandom valoiables, it may be\nhad to determine whether an onservabion is a result of sotem\ninterrelations or gandomner.\n- Jimulation is used in some cases, when an analytis Joluhon\npossible,or cuen poefeable.\nSimulation modeling and analysis can be fime consuming and expensic\n-Simulaton generater a way of evalyaring solutions but doer\nnot generate solution themselvy.\n- Simulation is not poecise- It does not ieid an answer but\nmetely poovides a set of the syrtem's desponses to diffe dent\noperating conditions In many cases, this lach of paecision ir\ndifficult to mearure.\n-It is a toialand egoor method that may podduce difredent\nsolutions in depeated ouns.\n-A good simulation model may be very expensive Simulation\noften requides a significant amount of computer time and\nis therefore ixpensive.",
+      "source": "ocr",
+      "confidence": 0.9265239949409778,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.15882750000128
+    },
+    {
+      "page": 6,
+      "text": "Date\nPage No.\nic mamaal mod i e [6]\nSolution\nStatic Mathematical Model\nDynamic Mathematical Model\n1 inis model repaerents the system\n1This model repoesents the system\nin which time plays nooole Cie.\nwhich is conknuously changing\nthe system isindependent of the\nwith time Ci4. the system can\ntime) and geneaally repaesents the be modelled as a function of tim\nsyplem at equiliboium.\n1In this mudel,if the state uarabler\n1 In this model, if the vagiable\nof the system at equiliboium is\na+ any partcukia paint of tim\nupdared then thede is no way of.\nseem to be updated or changed cy\nknowing how there valuer got\ncompage d to paeviour valuer\nUpdared foom the poe vious stare to\nwe havea mathemarical model\nthe curdent i-e. the toansition is\nor anglyrisof knowing the\nunclear.\nreajon in thie change of value.\n(i1) Tnese modeir are delatiuly\nInese models ade complex to\nsimple fo study and do not involve\nStudy and inudlve complex\ncomplex equations.\nmathematical equations-\n1 Static mathematical models ase\nDynamic mathematical modely-\ngencoally solved \"anglytically\"\nare gencoally solved \"aumerically'\n12\ndue fo its complerity, peoficulanly\ndue to its simple nature\nin cases whede analytical sdlution\nare difficult to deach.",
+      "source": "ocr",
+      "confidence": 0.9430457755576732,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.070619199999783
+    },
+    {
+      "page": 7,
+      "text": "Daic\nee\nPage No\ne\nStatic Mathematical Model\nDynamic Mathematical Model\n1Static mathematical models do\n1 Dynamic mathematicul mober\nnot invalue diffegential equations.\ninvolve difedential equations.\n7\nstakic mathematical modelsare\n1Dynamic mathematical models\nrelatiuly less time consuming to\nare more time consuming to\nactuaily build and simulate.\nbuild and simulate.\nStatic mathematical models do\nDynamic mathematical models\nnot invalve differential equations.\ninvolue diffedential equations.\nViid Example :\n(iii) Example:\nPBICE\n0\nConsider the dynamic\nDemand\nma thematical model wed in\nautomobile ruspension\nSuoply\nEquiliboiur\n(a=s)\na\nD\nK\nQUANTITY\nW\n(onidea h h nosc\now i b leeomt\n1))\n(ondi h)\ndq-b=1\nwhe oe i is the distance, D is the\nS=c+dP\ndamping faeto/ D & cv where\nAt equilibo)um/Q=s\nv is velocity of mars M, forze\nF(t),h is spoing constant. TnD\nequation is dynamic be cause\nand flt) are all functions of time",
+      "source": "ocr",
+      "confidence": 0.8522348552942276,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.301101600000038
+    },
+    {
+      "page": 8,
+      "text": "Date\nPage No.\nStatic Mathemarical Model\nDynamic Muthematical Model\nThis model :is memorgers as\ni This model possesses memae\nthe cudent output depends solely whede the cuggent stare and\non the curdent inputs without\nbutput depend heavily on both\nany influence foom part stats\ncurdent inputs and its bistoorical\ntrajectogy.\nI+ provider a single smapshot\n1t povider a continuour timen\noo stecady-state deult repoesenting\ntrajectory of poofile showing how\nthe system behavior at a\nthe system evolves aver an intent\nspecific, fixed condition.\nof time\nThese models cannot capture\n8) (nere models agoe specifically\nor reppesent toansieht be haviors,\ndesigned to captuse trarsicnt phae\noscillations or sudden syotem dirtuabances.\nOrcillations, oveorhoots, e\nxi) Example: Calculating the\ni) Example: Simulating the\nsteady deflection oo stdess distoibuted\ntime-vooding stdess, stauctoul\nacross a fixed boidge stouctude\nViboutongand potential desonance\nundeg a constant,unchanging weignt load.\nfocquency of the bosage duoing\nan active, moving caathguahe\nfremor.\nXi xumple: Analying the\nExample: Soling the static vortage\ndrops and fixed curdent distoibutions aconss\nchaosing/dichaoging toanscon,-\na resistive electrical ciocuit mesh opercuings\nvoltage spi her and phaue shifm\nover time acgoss a complex\npuwely under constint Direct (urdent(DC)\nAlternating (uraent(At) capacth\nand ind ucfor coluit netwonn",
+      "source": "ocr",
+      "confidence": 0.9266254837098329,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.2696497999986605
+    },
+    {
+      "page": 9,
+      "text": "1900M0\nPaaggNo.\n2yh ed ea Ru.\nadn aaw dbile\n[9b) mgy pun uo.4bhbo Ronnaou ym walaoed uoisuadns.\nto4nlos\nImpertance of diffedential equationrin cientific and engineging studies\n- Modcls Change Over Time → They mathematically define any\nreal- wold physical quantity that con tinuowly evolver flowr, or\nchanges dynamically with despect to time or space.\n- formulate Fundamental Laws They dioecy translote fondational\nphysical laus le-g. Newton's second Law of Motion, Maxuell's\nequationr, fousier's lawof heat conduction) into soluable enginecoing\nequations.\n- (apturer System incatiy → fney allow syrtemrto account for\ninternal storage effects line mechanrcal momentum, eiectoical\ncapacitarce,and thermal mars instead of assuming instantaneow deaction.\n- Poedicts Transient Benauior → They enable engineer to analyze\nHmpususy phasers such ay dangerour startup voltage spines, stoucuel\novershoot,and setling times before a system hits a stable vteady -shave\nbass regurded to deign clored-loop feed bach (ontodle (line PID conde)\nto stabilize oochen, autonomour vehiclers and ind ustoial machincog.\n--Simulates Nanural Phenomena→ iney act ar the poimaoy engine inside\ncomputational software to smulate fluid dynamis, gerddyn amic flight,\nwearher forecasting, and stress distoibupions in structural component.\n-Definer System Coypling→ They handle multidomain cnginecoing\npooblems by interconnecting vagious physical subsystems such as\ncoupling theamal heat dissipation with electical ciruit oesistance.",
+      "source": "ocr",
+      "confidence": 0.8479971896324839,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.492356500000824
+    },
+    {
+      "page": 10,
+      "text": "Dato\nPage No.\n-fucilitater Anglytical Treiching → They poovide poecare\nmathematical functior that geveal now minor weans to\ndesign inputs (linie mass, damping, or stsiffness) will change\nthe overall sarety and stability limits of a system.\nAnalog method for automobile suspension Boblem\n-The general method by which analog computers are applied\ncan be demonstrated wing the second ooder diffeoential\nequation shown below:\nMi+Dx+kx=kF(t)\nNow\n#\nMx=kF(t)-Di-kx\n-Suppose a vapiable repoesenting the input F(t)irsupplied and\nassume fos the time being thege exist vagiables representing\n-x and -doa\ndy\n-These three varsabler can be scaled and added with a\nsummeo to produce a voltage oepoesenting M ∂2x/ay?.\n-Integoating this variable with a scale foctor of 1/m pooduces det/dy\n-Changing the sign pooduces - d which supplier one of the\ndy\nvaricables initially assumed; and a fur ther integoation paudures -dy\nwhich war the other assumed varable.\n- for convenience, a fuother sign invertr is included to pochuce tox quq",
+      "source": "ocr",
+      "confidence": 0.9016519143031194,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.222475900000063
+    },
+    {
+      "page": 11,
+      "text": "01E0\nDaie\n\nPage No.\nMi+px+kx=kF(t)-\nNow,\nMi=kF(t)-Dx-kx-2\nA block diagram which toansfooms the inputs f(t),\n- i1 -x to mi and af ter some steps finally to +i\n(which will be the output produced) is shown below:\nMi\nF(t)\nC\n+x\n1/M)\nK\n-i\nFiguoe: Diagram for the qutomobile supensible pooblem\n1",
+      "source": "ocr",
+      "confidence": 0.7563776891482504,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.828697999999349
+    },
+    {
+      "page": 12,
+      "text": "Date\nPage No.\n- The rymbols used in the figude use standaod symbols\nfor doawing bloch diagaams repaerenting anglog compuler\ngroungenents.\n-The ciacles indicate scale fuctos applied to the vagsable.\n- Ihe triangular symbol at the left of the figuge deppesent\nthe operation of adding vgriables.\n-The triangular symbol with ci vertical bar depresents an\nin tegoation, and the one containing a minu signisa sign changer.\nf(t)R\nx\nD-i\n=x\n+x\n1/m)\n-1B\n-i\nMx+Di+kx=kF(c)\nMx= kF(t)-1x -kx\n-The addition on the left with its arrociated scaling facto, corder\nto the addition of the variabler repoesenting the thote fogres on the\n∂2x\nwheel, producing a varable representing voltage M\nae\nhne ey ey e sloolo al ou-\n\ns dd\nWeay tu!uanlo w!\n\nbeen described would be voltager, and the symbor would depocent",
+      "source": "ocr",
+      "confidence": 0.7797628179673226,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.381218100001206
+    },
+    {
+      "page": 13,
+      "text": "Page No\nwhatisa queuing system? list the uaosous chaoacterirxs\nof queuing system: Explain ole of queuing system in smulation\nstudy. Explain kendall Notation with example.2+2+2+4)\nSolution\nQueving Jystem\n-A queving system consists of one or mooe serveas that\npoovide service of some hind to aroiving customeg.\n- If the servers are bury the curtomers join one or more\nqueyes in foont of the serurs, hence forming a gueuing system.\nCurtomer\nSystem\nServeos\nTelles\nCustomeos\nBanh\nDoctoo, Nuser\nPatiens\nHospital\nCPU J/O devicer\nJobs\nComputer System\nManuficturing spilems\nMachines, Wor heos\nPaon\n-Waiting line queues age one of the most impootant ageas\nwhere the technique of simulation has been extensively employed\n-the waiting lines or queues are a common site in deal life.\n- people at pailway fichet window, vehicler at a petrol pumpor\nat a toaffic signal,products a+ a matching centeo, television\nsets at a depair shop are a few examples of waiting lines.",
+      "source": "ocr",
+      "confidence": 0.9369856196065103,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.273668499999985
+    },
+    {
+      "page": 14,
+      "text": "Date\nPage No.\nThe waiting line situations aoise, cither be caure,\n-thede isto much demand on the service facility so that the\ncustomess or entities have to wait for gefting service,or\nhave to wait for the enpities.\nbalance the waiting time and idle time, so asto heep the\ntotal cost a+ minimum.\n- the queuing theont giver the cdedit of its development\nto an engineer A k. Farlang,who in (g20, studied waiting\nline queuer of telephone calls in Copenhagen, Denman.\n-The problem war that dusing the busy period, telephone\noperator' wede unable to handle the calls, there was too\nmuch waiting time ,which gerylted in customeh dissatistachon.\nAooival\nEvent\nElements of Queuing otem\n-Population of- customron or calling sovn\n一.Arrival\nNO\nServer YES\n- Queue waiting line\nbusy?\n-Service\n-Output\nUnit enters\nUnit\nqueue for\nenteos\nservice\nseovice\nfigure : Queuing (ytem Entry",
+      "source": "ocr",
+      "confidence": 0.9463545586913824,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.446476499999335
+    },
+    {
+      "page": 15,
+      "text": "Charaltenstiys of Queuing system\n1The calling Population\n-1+ depre sents the number of customeos in total who want\nto get seovic of some nind in the queve of some paotitular\nsontem.\n-In some cases the calling population can be considaged \"inhinie\"\nif not specified in which cave we do not specif it ar such in\nthe kendal notation.\n1) Arrival Pattion\n-IH depesents the way of interarrival of customeor in the queue,\nwhether thisargival followr Marhovian (Poisson) distoibution,\ndefeoministt distoibution or any gencral probabilitg distoibution\nin which cave ae depoesent if sespectively by M, Dor G\nArrival sate too high, can cauve the capacity of the veoved\nor systems to be overwheimed.\n(i) Queuing discipline\n- The queue formed may be of the tope FIpo (Rost in fiogr Out)\nLIFO (Lart In fiost Out), S/RO (Seove In Gandom Oader) SPT\n(Shortest Pocelsing Time Fiost)\nby 1q1 in A/B1s/q/c/p",
+      "source": "ocr",
+      "confidence": 0.8963422775268555,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.947059199999785
+    },
+    {
+      "page": 16,
+      "text": "Date\nPage No.\nService\n-The service reppesents what the customeos cot loohing for inq\nrystem and there cade generally a number of seovers to attend\nto this need.\n-Generally/queuingy system can be of The type singleseover\nsingle queyc, multiple seover multiple queue or multiple deover\nsingle queue.\n1Output\n-I+ depresents the way the cwtomers leave the syrtem affer\ngerting the vervile\ni Sy stem capaicity\n- I4 deprejents the total number of cutomear that the ootern\ncan accomodare at any point in time\nCalling\nPopulation\nAoojual\nService\nQueue\nfrure : A simple figure to repaesent queuing sy sem with\nfeedbach (if the output doesn't loop bach then it is\nwithour feed bach)",
+      "source": "ocr",
+      "confidence": 0.941143810749054,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.1601033999995707
+    },
+    {
+      "page": 17,
+      "text": "Dais\n.o eg69\nPage No.\nRole of que uing sy rfem in simulation study\nIdentifies System Botttenechs\n-It tracks exactly wbee and why operational delays happen\nRbp Buaoed pub u nab w! Buw\nOphmia locton\nu50) gu.1 Bu.4inm pub (reaglonu heau u)blu e0 ynts\nhuahenn nuRg sthllt\nsw a)neas bushebn eo sbens loneon ala !aedun my tst t1-\nmolt watshs libeano tdnes.p\nPredicts Performarce Metrics\n-It generates critical operational dara line average wait\ntime, seover utilization oates, and overall throughput.",
+      "source": "ocr",
+      "confidence": 0.7872531116008759,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.588027100000545
+    },
+    {
+      "page": 18,
+      "text": "Date\nPage No.\nkendall notation\n- hendall notation represends most of the important featias\nof the queuing sytem mathematcally.\n-hendall notation is of the fom A/B/s/q/C/p\nwhede:\nA= Arrival patteom\nB= service parteon (servie is provived by thesealeo)\nS= Dumberof serveos\nq= Queuing disipline\nc= syrtem capacity\nD= Calling populchion\n- The arrival patteon or the seovice patteon eitber follow.\nMarhouian (Poisson) distributson (depresented by M) or ir\ndeteoministic (represented by D) which depoesents corsant\ninferaoosual rimerar oppored to exporential cosval dr seovice\npatteon in Markovian) or General distribution (depoerented byG)\n- The queuing discipline, if not spesifred, is Fifo, otberwge,\nit can be FIFO, LIFO, SIRO or sPT ar mentoned.\n-The calling populaton,if not specified, can be consideged,∞.",
+      "source": "ocr",
+      "confidence": 0.9377135322207496,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.00125990000015
+    },
+    {
+      "page": 19,
+      "text": "Page No.\nExamples of kendall notation\n1 M/D/1/CUFO/20/1000\n- inis depreents a system with Markovian arrival patteon,\nserved by one seruer with deterministic service patteon-\nThis means arri val is exponential seovice pattern is constant.\n- The queuing dricipline is Lifo which mear the queue is\nof the fom stach with capacity 20 and at any time the\nwaiting in the queue) =20-1=19\n-ine calling population is 1000.\nii M/D/1\n-This repaerents a system with Markovian aroival patteon\nand deterministic service pattern served byone seover\n- The queving discipline is Fifo and the calline population\nis infinite ar it is not specified, system capacity also ∞\n-M/D/1≈ M/D///FIFO/∞/∞",
+      "source": "ocr",
+      "confidence": 0.9487169943749905,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.8295777000003
+    },
+    {
+      "page": 20,
+      "text": "Date\nPage No.\n5 Define Maonov chain: list the key feature and\napplicapon of Maorov chain. [2+4]\nfolution\nMarlov (hains\n(the net step) depends only on the poesent sate, it har no\nmemooy of how the present state war deached:\n- A Maohov chain isa sequence of random valuer whase\nprobabilities at a time inteo val depends ypon the jalue\nof the numbeaat the poe viour time.\n-If the futuse sttes of a process are independent of the\npast and depend only on the poevent the process is called\na Maonov poocess- A disire te stare Marhov poocess il calied\na Marhov chain.\n-A Maonov (hain is a random procer with the propeta that\nthe next tate depends Only on the cuddent state.\n-M/M/m queues can be modeled using Maohov pooceres.\n-I+ follows Maohov propeotf (the tate of the system at\ntime t+ 1 dependronly on the srate of he sgsem at time t)",
+      "source": "ocr",
+      "confidence": 0.941976261138916,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.1432284000002255
+    },
+    {
+      "page": 21,
+      "text": "Page No.\nkey featuses of a Marmov Chain\n1 The outcome of cach experiment is one of a se of\ndiscrere Marhov stules:\n1 The outcome of each experiment only depends only on the\npaesent state and not on paut state (since the Markov\nprocess is srsteless so it has no memooy of bow it seached\nthe present state).\nβ(Xn11=j|XA=in,×n1=1n-1/...,×O=iO)=P(Xnn=j|xn=in)\ni) The transition probabilities in Manov chain is canstant for\n0\nthe transition poobability matox p\nij to be constant whee\n0\nP\n10\n(Pis constant ro Parocoant)\nρ=\n0\n0\n21\n20\nρ\nρ\nn\nnl\nApplication of Markov chain\n-Used in pattern recognition.\n- Used in routing and page oank algoithm.\n-Used in weather forecasting.\n-Used in stock market posdiction\n- Used in fooecarting product succey.",
+      "source": "ocr",
+      "confidence": 0.8631623014807701,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.31031449999864
+    },
+    {
+      "page": 22,
+      "text": "Date\nPage No.\nwhat ade different random number generation\nmethods? Explain with examples.\nSolution\nlinar (ongouenhial Method o Mixed Congouential methad\n- The linear congruentiol method generates a sequence of\nintegers x1, Xzy. between zeau and m-1 by foilowing recuasin\noclationmip.\n-x1+1-(axi +c) mod m, i=0, y,2, xwhiese the initial\nvalue Xo is called seed, a is the multiplica; cis the incderorm\nand m is the modulus\n- When c= O /the form is known as multiplicative\ncongruential method.\n- Using this aelation,the random cumber can be geneated as\nR.=xi/m;1=1,2,3..,\nExample 1: 1e+ x0=27/9=17,c=93,and m=100,then i=5\nx1= (17 ×27+93) m0d100=2,R1=2/100=0-02\nx2=(17×2+43):mod106=72,82÷77/100=0022\nx3=(17×77+93)m0d100=52,83=52/100=0.52\nxq=(13×52+93)mod100=23,R4=27/100=0.22\nX5=1x27+93)m02100=2R5=2/100=0.02\n∴ Gencrared andom no's aper 5 iteatonr cae 0.02,0.77,0.52,0.27,0\nExample2: let xg=2g,a=9,c=49, and m=100\nx0=29,R0=29/100=0.29\nx1=(9*29+99)m02100=10,R1=:10/100=01\nx2=(10x.9+49)md10023g,R2=39/100=0.39\nx3=(39×9+9g) mod 100=0,R3=0/100=0\nGeneaged andom nambeae 0.29, 0.1,0.39,9099",
+      "source": "ocr",
+      "confidence": 0.9240951579192589,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.4886753000009776
+    },
+    {
+      "page": 23,
+      "text": "Page No.\n1 Multiplicative Congouendial Method\n-Basic gelationship\n-xi+1= (aXi) mud m, whede a>0 and m≥0,,most natuoal\nchoice foo m is one that equals to the capacity of a computer word.\n-m=26 (binaoy machinc),where b is the number of bits in the\ncomputer word\n-m=10d (decimal masnine), where d is the number of dignits\nin the computer word.\nExample: Use Multiplicative Congruential Method to\ngenerate sequence of 3 random numbess with Xo = 117,\na=93 and m=1000.\nNote tha+ xi+1= (aXi) modm\nSo\nx1=(93x117)mod1000=311=3)/1000=0.03)\nx2= A3x31.) mo2 1000=333 R2= 333/1000=0.333\n(43x333) mod 1000=319;R3=319/1000=0.319\nX3=\nThedefire the andom numben geneaated 9oe 0- 031, 0.333 and 0-319.\nMaximum Pcoiod Calculation (P)\nlongest possible perioa is P=m = 2b,which is achieced provided that\n(is relaticely poime to m. (that is, the greatest common factor\nof cand m is 1), and g= 1t 4k, whede k is an integer.\n-Case 2 → for m a power of 2, say m=2b, and c=0,the longest\npossible peosud is P=m/q=2-2 which isachieced provided ma e\nisodd and the multiplier,a, isgiven by 9=3+8k or 9= 518k, foramec0,1.\n-(ase 3 → for m a prime number and (=0, the longert passible\nperiod is: P=m-1,which is achieved provided that the multipliera\nhas the propeaty that the smallest integerk such that 9k - I ir dirsibe\nbymis k=m-1.\nCSCamSeannor",
+      "source": "ocr",
+      "confidence": 0.9262551549942263,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.5419034999995347
+    },
+    {
+      "page": 24,
+      "text": "Date\nPage No.\nExplain the algooithm of kolmogooov-Smionov Test with example. 9\nSolution\nProperties of Random Numbers\n- Random jarsables are samples drawn foom a uniformly distobuted\ndandom variable between some sansficd inteovair, they have\nequal poobabllity of occurdence.\n-Propexties of gandom pumber har two important statistical\nPoopeoties\n1 Uniformity\n1 Independence\nEach random num ber Rt is an indepen dent sample drawr foom 9\ncontinuous uniform distoibution between O and 1\n(11 0≤x≤1\npdf: f(x)=\n0otheowise\nIf the inter val between O and I is divided in tu n equal parts or\nclasses of equal length then\n- The probability of obseruing a value in a specified inteo val is\nindependent of pae viour valye doawn.\n- If a total of m observations are tanen then the expected\nnumber of obseouations in each inteo val is m/nr fo unifom\ndistribution",
+      "source": "ocr",
+      "confidence": 0.9465498228867849,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.224726799999189
+    },
+    {
+      "page": 25,
+      "text": "Page No.\nAlgooithm of kolmogooou-Smirnov Test\n1 foamulate the hypothesis\nHO:Ri=U[O,]\nH1:R:FUCO,1]\nthe smallest abseouation, s0 that R(1) ≤R(2)≤≤R(N)\n(iii) (ompute:\nD+=max [{;/N - R(i)}\nD=mqxR(1)-(i-1)/N)\n(iv) Compute D=max(D+, D-)\n1 locate in table the coitical value Da foo the specifed sismiiance\nlecel & and the given sample size N.\nif the sample statistic D is greater than the critical varue, De\nthe null hypothesil that the data are a sample foom a unifoom\ndistribution is ejected 1f D≤ Da, conclude that no difeence\nand the uniform distoibution.",
+      "source": "ocr",
+      "confidence": 0.9081745594739914,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.7475297000000865
+    },
+    {
+      "page": 26,
+      "text": "Date\nPage No.\nExample of kolmag crov- Smianou Test\nSuppore that the fice numbeas 0.44,0-81,0:14,0.05,\n0.93 wee gencared and it is desided to peafom a test\nfor uniformite by uying the kolmogooor-Smionov test\nwith the level of significance = o-05.\nSolution\n1 formulate Hypothesis:\nHo:Ri=UCO,1]\nH1: R: ≠U5O,1]\n1 Peafuam the calculation ar:\n0.44\n0.05\n0.14\n0.81\n0:93\nR(i)\n0.20\n0.40\ni/N\n0.60\n0080\n1000\ni/N-R(1)\n0.15\n0.26\n0016.\n0.07\n0.04\n12.0\n.0\n50.0 N/(1-)-()y\n12.0 = 1 pub 92.0 = 1 0 ay us hlnd 4)1-\n-Th)m(2)(2(2)(2=0a.(2(.26.\nTDe lae lat ae a la ( a h a a\nand N= 5 is 0.56327\n-Since,the computed value, 0.26 is less than taby lated\nCoitical value, 0.56327,the bypotheir that the distoibution\nof the gencoated nurmbeo isthe unifoom divtoibution ir not\nrejected",
+      "source": "ocr",
+      "confidence": 0.8942441889425603,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.8602191999998468
+    },
+    {
+      "page": 27,
+      "text": "Solution\nNay lor and Finger Validation approach\n-Naylor and finger formulated a thote - step approach to the\nvalidation process\nValidate model assumptions.\ninput-output transfomation for the deal system. (validating\ninput-outout toansformation)\n@ Face Validiny\n- A model that has high face volidity appe as to be gearonoble\nimitaton of geal world system to people who are knowledge able\nabout deal world system.\n- Face validity is tested by having ery and people hnowledgeable\nwith system, examine model output for reasonableness and in\nthe process identify deficiencies.\n- An added aduantage of having the users in volved in validio\nis that the model's cdedibility to users and wer's confidence in\nmodel in ceuses.",
+      "source": "ocr",
+      "confidence": 0.954142549458672,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.802002899999934
+    },
+    {
+      "page": 28,
+      "text": "Date\nPage No.\n6 Validation of model asumptions\n- Model assumptions fall into two categorses : stouctural aisumption.\nand data arjumptions.\n-Stoucturul assumptionsdeal with such questions as how the system\noperates how it is physically grounged, what hind of model should\nused for examples number of servers in a feirt food doive thoough.\nline and if there is more than one how are they utillzed? Do the\nseoves wosh in parallel whese q customer completer q toansa(tion\nby visiting a single server or dver one ser ves tane orders and\nhandle payment while other prepader and serier the or der.\n- Data alsumptions → what hind of input dara model ures? What ase\nthe parameter values to the input dara model? here must be\nSufficient amount of approptiate data quailable to build the\nconceptual model and validate the model. Data shouid be verified to\ncome foum a geliable souoce Any outlier in data should be cheched.\nValidatingy Input-Outout Transformations\nCompare the model input-output toansformations to corderponding\nin put-output trunsfomation for the geal system.\n-Uiew the model as q black box.\n-Fee:d the input at one end and examine the output at the other end.\nmodeloutput.\n- If they fit closely the black box seems worhing fine.\n-Otherwise,something is wrong.\n-Data gecorded while observing the system murt be auailable in\nooder to pertorm this lest.",
+      "source": "ocr",
+      "confidence": 0.9557663312664738,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.3900321000000986
+    },
+    {
+      "page": 29,
+      "text": "Model validation\n-Model validation isa necessary requidement for model application.\n- To do a geliable validation,several steps must be raneh and\neachof them may be a sourle of eroos which will influence\nthe final desult.\nValidation\nExpersmental dala\nModel (theory)\nParameteos\nModel (program)\nInput\nExpeosmental dara.\nSimulations\nVALIDATIONS\nof caliboation, errors in the code, eooos in the inputs, egjos in\nthe use and erooos in the experimental daty\ncsa",
+      "source": "ocr",
+      "confidence": 0.923287628328099,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.8294802000000345
+    },
+    {
+      "page": 30,
+      "text": "Explain the simulation Run stanstis with example[5]\nSolution\nSimulation Run statistics\n- (onsider a single-serveo sysem in which the aoosuals ocur\nwitha paisson distribution and the service time has an exponential\ndistribution:\n-suppose the study objective isto measure the mean waiting time,\ndefined asthe time entities spend waiting to geccive service\nand excluding the service time itself.\n- This system is commonly denoted by M/m/1 which indicates;\nfisst ,that the inter gooival time is distributed exponentially; second\nthat the service time is distoibuted exponentially and thiod that\nthere isone serco. The M stands hor Maohovian, wnich implier\nan exponentral distribution.\nIn a simulation oun,the simplest approach isto estimale the mean\nwaiting time by accumulating the waiting time of n successine\nentitiesand dividing by n.\n- This meacuuse the sample mean, is denored by I(n) to emphigsize\nthe fact that its value depends upon the number of obseg vations taken.\n- (f di (i=1,2,./n) are the individval waiting times\nCincluding vaue for those enties thar do no ve wait)the\nA\n≤d.\nx(n)=\nt\nU\nIc!",
+      "source": "ocr",
+      "confidence": 0.9117573808740687,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.2593495000000985
+    },
+    {
+      "page": 31,
+      "text": "Date\noH egs\nPage No.\nentity on the line clearly depends upon the waiting time of its\npoedecesson.\n-Any sesses of dat that has this properny of having one value\naffect other values is said to be autocorrelated\n-The sample mean of gutocorelated data can be shown\nto appo oximate a normal distribution ar the saimple size incorer.\n-The equation (n)=\nremains a satis fuctury estimale\n0\n1=1\nfor the mean of autocordelated data. A simulation oun is started w\nthe system in some initial state faequently the idle state,in which\nno seg vile is being given and ne entitle ase wgiting.\n- The early arrivals then have a move than normal probability\nearly arrivols will be biajed.",
+      "source": "ocr",
+      "confidence": 0.9022044671906365,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.7824211999995896
+    },
+    {
+      "page": 32,
+      "text": "Date\nPage No.\n[6]\nSolution\nlet u conside a Gro (hehout Counter A [ge v Q\nqueue. The simulation will oun until lo0o custimers hove been seoved.\nIn addition, assume that the inter-arrival time of the customers is\nexponentially distoibuted with a mean of 4.5 minater, and that the\na standard deviation of O.6 min utt. When the carhier is bus a queue\nfoomswith no customens turned away.",
+      "source": "ocr",
+      "confidence": 0.9354613661766052,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.293094299999211
+    },
+    {
+      "page": 33,
+      "text": "Aduance simulation time to event time.\ne i f utist\nmain poogoam\nOoN\nmain poogram\nGenerute fingl deps.\ncall RepurtGencoction)\ninitialize the model.\ncall-Initialization()\nmain() program\nStart simulation-\nSimulation\n28a00\nV\nyy\nexet oglent\n*eu n\n(l Aaeu)\ncall Pooces Aoonalc)\nPage No.",
+      "source": "ocr",
+      "confidence": 0.8210995510220528,
+      "confidence_tier": "acceptable",
+      "status": "success",
+      "error": null,
+      "processing_time": 2.9695630999995046
+    },
+    {
+      "page": 34,
+      "text": "Descoiptions\nVariables\nSystem state:\nNumber of customes in queue at cuogent simulated tine\nQucuelengm\nNumber of customer beiny served ar cuaaent simulated time\nNumberth Services\nCntity Atbibuter and sets:\nFCFS Queue of customer in system\nCustomen\nfuture Event list\nPriority-ordeged list of pending event\nFutureEventlist\nActiuity Durations:\nThe integ-gogsval time betusenpreviour catms\nMeaninteo Poxsual Time\narosval and the next godival\nMoanservice(ime\nThe service time of the mort gecent customer\nto begin service\nIn put Parameters:\nMean inter aogival time, 4.5 minutes\nMcanInter Aoxual lime\nMeanService Time\nMean service time, 3.2 minutes\nSIGMA\nStandard deviation of scovice time,0.6 minuter\nTotalCurtomey\nThe stopping coiterig-number of cistoroco\nto be scoved, 1000\nSimulation Vanables\nThe curdent vave of simulaled time\nCloch\nStatistical Accumulatuos:\nTime of ocecuooence of last event\nlast Event lime\nTotal bugy time of server (0 far)\nTotalBusy\nmaxQueuelingth\nMaximum length of waiting ine (so fur\nJumRespone Time\nSum of cartomer response times forall customer\nwho have departed (ofar)\nNumber of depaotures (so for)\nNumbeaOfDeportures\n4.or mose\nlongJeovice\nNumber of (ustomer who spent",
+      "source": "ocr",
+      "confidence": 0.9398780340949694,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.18084909999925
+    },
+    {
+      "page": 35,
+      "text": "Page No.\nVanables\nDescospron\nSummaioy statistics:\nRHO=BusyTime/Cloch\nPoopurtion of time server is bury\nAUGR\nAveaage Response Time\nPC4\npropootion of customeas wha spent 4\nor more minutey or the chechout counter\nfunctions\nDescosptson\nExponential (mu)\nfunction to generate samples foom an\nexponential distoibution with mean mu.\nNormal (xmurSiamA)\nfunction to generate samples foom a\nnoomal distosbution with mean xmy\nand standaod deviation siamA\nMethod\nDescription\n(nitiallzation\nInitialization method\nPoocessArrival\nEvent me thod that executer the arosval event\nPoocessPeparture\nEvent method that executer the depaoxure eunt\nRepoorGeneration\nRepoot Generator",
+      "source": "ocr",
+      "confidence": 0.9448029359181722,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 3.3980160000010073
+    },
+    {
+      "page": 36,
+      "text": "1 Explain about simulation of a central prolessing unit for\nthe lower level of abstraction.. [6]\nSolution\n-We consider a loarr level of abstraction and look ut the\nsimulationof 9 (PU. Whereas the high-leuel simulation trealed\nexecution time of a progoum ar constant, at the lower level\n-The input doiving this simulation is stocams of instructions\n-The simulation worls through the mechanics of the cpuls\nlogical design to find out what happenr in rerponre to that\nstreamy how long it tanes to execute the progoam and whede\nbotHeneck exists in (PU design-\n- Main challenge to male effective use of a (pu isto auoid\nstalling it staling happens whenever the cPu commits to executing\nan instruction whose inputs aot not all ready oo poesent.\n- A leading cgure of stalls is the latency delay betoeen cpu and\nMain memood,which can be tens of cpu cycler.\n- Example: one instouction might initiate a gead : load R2, 4(R3)\nwhich is an assembly language satement that instoucts tha cpu\nto use the daty in degisteo 3 (afteradding vglue 4 to it) as q\nmemooy add ders and to put the cdata found on thgt addoess into\ndegisto 2.\n- If the (PU insisted on waiting foo that data to appear in 9 degister 2\nberoge further exe ution, the instauction could staill the coufora long\ntime if the deferenced addoers is not found inthe cache\n(hh e u o e Ra t an d leead ua\nadd by R5\nS",
+      "source": "ocr",
+      "confidence": 0.9017134021829676,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.571968000000197
+    },
+    {
+      "page": 37,
+      "text": "sted\nDate\noeps9\nPage No.\n-This instouction (add R4,R2,R5) adds the contents of degistes?\nand g and places the result in oegister & if the data expected in\ndegister2 is not yet poesent the cPu will still.\n-Thir soot of arrangement just descoibed war fost used in the\nearliest supercom alteas. Moveon Micropoocessosos add some additional\ncapabilities to exploit IlP (Instruction (evel Paoallelism)\n-Pipelining har long been gecognized as way of accelerating the\nexecution of computer instouctions.\n-Pipeline exploits the fact that each instouction gos jequentially\nthrough several stuges in the cousse of being poocessed separate\nhardware resources ase dedicated to each stage, permitting multsple\ninsto uctionsto be in various stages of poocessing concuroently.\nILP CPU\nA topical sequence of stages in an Ilp (pu i ar follows:\nInstouction fetch → the instruction is fetched foom the memoog.\ninterpeted to discover what opeoution is specified; the register\ninvolved are identified\n- Instouction issue → an instouction is \"issued \" when there\nare no constoaints holding it back foom being executed.\n- Instouction execute → the instruction is peo foomed.\nIn stouction com plete → results of the instouction are stored in\nthe despnation regsster.\n-Instouction goaduate → execufed instouctions oge graduated\nin the order that they appear in the instruction strearm.",
+      "source": "ocr",
+      "confidence": 0.9254591145685741,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 6.7351840999999695
+    },
+    {
+      "page": 38,
+      "text": "Date\noege\nPage No.\nSimulation model of ILP CPU\n-·Fenh\n- Read foom sinulated memooy and cache\n→ Register mapping\n-Decode-\nBranch poediction\n-Issue\n→ Input degirters murt be avarlable\n→ functsonal units m ust be avallable\n-Execute & complete\n> Find oanch\n) Register woiting\nRelease functional units and degistes\n-Graduation (find exception)",
+      "source": "ocr",
+      "confidence": 0.9052762634613934,
+      "confidence_tier": "high",
+      "status": "success",
+      "error": null,
+      "processing_time": 4.966987199999494
+    }
+  ]
+}

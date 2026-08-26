@@ -1,0 +1,112 @@
+File: C:\Users\LENOVO\Desktop\camscanner_notes.pdf
+Type: pdf
+Total pages/items: 5
+Total time: 534.5s
+============================================================
+
+--- Page 1 | source=ocr | confidence=0.9721 ---
+THOMAS H.CORMEN
+CHARLES E.LEISERSON
+RONALD L. RIVEST
+CLIFFORD STEIN
+Over
+1 MILLION
+copies sold
+worldwide
+INTRODUCTION TO
+RITHMS
+ALG
+EDITION
+FOURTH
+
+--- Page 2 | source=ocr | confidence=0.0000 ---
+
+
+--- Page 3 | source=ocr | confidence=0.8297 ---
+Algosthm and its propeories 1.1), Detarled atfirenceor
+Date
+Paga
+such subtopiy later separately
+WAP to ind the sum of the diagonal eleent of 33
+#include<iastotam>
+using namespacestdj
+int main()
+int matrix[3][3];
+in+ pasncipalum co;
+int secon darysum=0;
+cout << "Enter elements for a 3x3 matoix: " << ende;
+for (in+i=0; i<3;i++)+
+for (intj=0jj<3;j+t)
+(in >> matrix (i ](j);
+3
+3
+for(inti=0;i<3;i++)
+for (in+ j=0;j<3;j++){
+// ondition for Poincipal Piagonal
+if (i=g)
+principalsum+=maloix[i][]
+if (itj==2){
+secondarysum t= matoixlij[j];
+h
+6
+5
+1-Sthay--U\
+ua>>1
+puasunsbdoused
+cout "Sum of Principal Diagonal elements:
+"« secondaoysum <<ende
+cout << "Sum of Secondary Diagonal elements:
+deturn 0
+y
+
+--- Page 4 | source=ocr | confidence=0.8318 ---
+l0
+mtnae Busets
+Date
+Page
+Cant o s e e la-ua)
+
+without wing libray function-
+#incdude <iostream>
+using namespace stdj
+bod ispalindrome (stoing s)
+in+ e=s-length()j
+string dev= ""l,
+for (int i= 0ji<l;it+)t
+dev+=s[e-i-1]j
+4
+return dev==s;
+2
+int main()
+stoing j
+cout << "Input a stoing: 1!,
+cin>>i;
+COUt"(heching wheth""is Palindoomeende
+1" <cende
+if (isPalindjome(a) cout << i<<
+is Palindoome
+" << end l)
+else cout <i«" is not Palindome
+3
+
+--- Page 5 | source=ocr | confidence=0.8631 ---
+#incude <iostdeam>
+int main()
+bool isPalindome (ting s)
+Using namespace stdj
+Using two pointer
+detuon tove;
+while(e<r)
+in+ r=s. length()-1j
+h
+stoingx;
+in+ e=0j
+coutc
+(in>>x;
+if (sce]! =st0))
+r--1
+e++j
+"Input a string"
+oton folse;
+十
+1
